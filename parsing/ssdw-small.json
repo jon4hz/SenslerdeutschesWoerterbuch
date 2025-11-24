@@ -13,7 +13,9 @@
         "tags": [],
         "synonyms": [
             "ääbe",
-            "ääbezi"
+            "ääbezi",
+            "flach",
+            "bis auf die Wurzeln"
         ]
     },
     {
@@ -28,7 +30,9 @@
         "description": "(-gfygget): plagen, necken, bes. wenn betrunken (derb / Pl2). ↑höḷke.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "höḷke"
+        ]
     },
     {
         "term": "aagnääm",
@@ -36,7 +40,8 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "chomlig"
+            "chomlig. hiimelig",
+            "ggattiget"
         ]
     },
     {
@@ -78,7 +83,9 @@
         "description": "(-et): anschreien (Dü He2 Gi1). ↑sandutte.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "sandutte"
+        ]
     },
     {
         "term": "äär",
@@ -116,7 +123,7 @@
         "sources": "[auch äs (Re1 / wh)]",
         "tags": [],
         "synonyms": [
-            "as2"
+            "as2. vgl. Anhang 2"
         ]
     },
     {
@@ -125,7 +132,8 @@
         "sources": "[zu Schùtz ◆ Id 8,1709: nur BE]",
         "tags": [],
         "synonyms": [
-            "Pysswasch"
+            "Flùss",
+            "chiigle"
         ]
     },
     {
@@ -153,7 +161,10 @@
         "tags": [],
         "synonyms": [
             "owa",
-            "wua"
+            "wua. pärdi",
+            "tampi",
+            "ytem",
+            "miera"
         ]
     },
     {
@@ -161,7 +172,9 @@
         "description": "(-er, -t): abergläubisch (wh 76). ↑chlǜpfig.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "chlǜpfig"
+        ]
     },
     {
         "term": "abitz",
@@ -201,7 +214,7 @@
         "synonyms": [
             "ggonterbiere",
             "ggontere",
-            "zrùgg·gää"
+            "zrùgg·gää. Antwort) gää"
         ]
     },
     {
@@ -214,7 +227,8 @@
             "brene",
             "bübele",
             "füüre",
-            "fürtüüfle"
+            "fürtüüfle",
+            "tüüfḷhiile"
         ]
     },
     {
@@ -233,7 +247,11 @@
         "tags": [],
         "synonyms": [
             "hööre",
-            "zǜpfe"
+            "fǜǜrtue",
+            "uufgää",
+            "zrùggstaa",
+            "zǜpfe",
+            "fertig"
         ]
     },
     {
@@ -241,7 +259,9 @@
         "description": "(-et): durch Heuchelei erschleichen (Ta2). ↑glyyssne.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "glyyssne"
+        ]
     },
     {
         "term": "arniesse",
@@ -267,7 +287,8 @@
         "sources": "[auch erwoorge (Wü Üb1 Ta1 Gi1 Re1 Si1 Ss / wh), arwoorgge (Ta2 Pl2), erwoorgge (Dü2 He Si2), erwoorgle (Üb1), erwǜǜrge (Üb2 Re)]",
         "tags": [],
         "synonyms": [
-            "apǜre"
+            "apǜre",
+            "tööte"
         ]
     },
     {
@@ -275,14 +296,18 @@
         "description": "(m, unveränd./-e): Aschengrube für Tierhäute, Gerberei (wh 38: \"Pl\"). ↑gäärbe.",
         "sources": "[† ◆ zu Äscha ◆ Id 1,567]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "gäärbe"
+        ]
     },
     {
         "term": "Aschterli",
         "description": "(n, -eni): Aster, Herbstblume (Ta1); ▲Meie. ↑Bienitrooscht. ZSS: Bäärg~.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Bienitrooscht"
+        ]
     },
     {
         "term": "Äss·lätzli",
@@ -303,7 +328,11 @@
             "preschtiere",
             "toole",
             "uushaḷte",
-            "vùrbùtze"
+            "vùrbùtze. mege",
+            "vùrlyde. ❷ Widerstand leisten",
+            "62); SYN",
+            "häbe",
+            "Egi"
         ]
     },
     {
@@ -314,7 +343,9 @@
         "synonyms": [
             "befrye",
             "lööse",
-            "uufbine"
+            "uufbine. ANT",
+            "atchnǜpfe",
+            "waarm"
         ]
     },
     {
@@ -343,7 +374,9 @@
         "description": "(-ggrǜtscht): hinunterrutschen, auch zB Getränke: bi dem rǜtscht is [= alkohol. Getränke] ring ahi (Vaucher 15); ↑aylööse.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "aylööse"
+        ]
     },
     {
         "term": "Baabi",
@@ -365,7 +398,7 @@
         "sources": "[Beere nach sds nur im Oberland bekannt ◆ Id 14,206]",
         "tags": [],
         "synonyms": [
-            "Priisḷböri"
+            "Priisḷböri. Hiiti"
         ]
     },
     {
@@ -398,7 +431,9 @@
         "description": "(m, unveränd.): ❶ Wange (sds 4,17 / wh 22, 184, 189); ma isch i de Backe müed cho is z chöie (pm 16); ▲Chopf. ZSS: Chǜnnpackli. ❷ Hinterbacken (We1); di guete hii di andere gjagt ù trǜbe, as ne de Schwiis ùber ali vier Backe ahitropfet isch über Wangen und Pobacken (pm 15); ↑Chratte. ZSS: Fǜdle~.",
         "sources": "[auch Backa, f (sds: Fr / wh) ◆ Id 4,1074]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Chratte"
+        ]
     },
     {
         "term": "Bale·stäcke ",
@@ -406,7 +441,7 @@
         "sources": "[das dt Wort fand auch den Weg ins Patois: balstek(e) (Id) ◆ Id 10,1647: nur FR um 1720]",
         "tags": [],
         "synonyms": [
-            "Baleschlaag"
+            "Baleschlaag. schlaa"
         ]
     },
     {
@@ -415,7 +450,7 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "heiche"
+            "heiche. ZSS"
         ]
     },
     {
@@ -430,14 +465,18 @@
         "description": "(m, -e-): Bart (wh 99, 181); as isch an öltera Maa gsy mit am ena gfenzlete, strube Bart (pm 97); ↑Haar.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Haar"
+        ]
     },
     {
         "term": "bättig ",
         "description": "(-er, -scht): betend, fromm: mit mords bättige Lüt ù mit stächige Ggùschteni muesch dù nüüt z tüe haa (Volkskalender 1996,60); ↑katolisch.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "katolisch"
+        ]
     },
     {
         "term": "Bchiischta ",
@@ -492,7 +531,8 @@
             "Lääger",
             "Näscht",
             "Nùneli",
-            "Nùùscheli"
+            "Nùùscheli. U-BEGRIFFE",
+            "Pritscha"
         ]
     },
     {
@@ -507,7 +547,9 @@
         "description": "(-er, -escht): bewölkt (allg.); ↑ fiischter, zigeret. • Ra.: schitter bys bewöukt sieht schlimm aus, schwach (Jugend / Wü2 Ta2).",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "fiischter"
+        ]
     },
     {
         "term": "Bieni",
@@ -515,7 +557,11 @@
         "sources": "[auch Bienli (Ss1)]",
         "tags": [],
         "synonyms": [
-            "Bejeli"
+            "Bejeli. Hösli",
+            "Hùngg",
+            "Piita",
+            "Waaba",
+            "Bena"
         ]
     },
     {
@@ -524,7 +570,8 @@
         "sources": "[heute meist begääre ]",
         "tags": [],
         "synonyms": [
-            "wele"
+            "wele. ZSS",
+            "wǜntsche"
         ]
     },
     {
@@ -541,7 +588,8 @@
         "tags": [],
         "synonyms": [
             "aatme",
-            "schnuufe"
+            "schnuufe. ❸ winden",
+            "ruusse"
         ]
     },
     {
@@ -550,7 +598,7 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "Rootchabis"
+            "Rootchabis. roota) Chabis"
         ]
     },
     {
@@ -559,7 +607,8 @@
         "sources": "[auch Blätti (sds: Gu), Dim. Blatteli ◆ lebendig; junge Gen. zT nur noch passiv ◆ pat pḷati, pyati 'kl. Platte' (Currat) ◆ Id 5,189 u. sds: nur FR]",
         "tags": [],
         "synonyms": [
-            "Täller"
+            "Täller. ZSS",
+            "Blatteli"
         ]
     },
     {
@@ -568,7 +617,7 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "Zyttùng"
+            "Zyttùng. ZSS"
         ]
     },
     {
@@ -584,7 +633,7 @@
         "sources": "[Dim. Blüemli ◆ neu ◆ Id 5,72]",
         "tags": [],
         "synonyms": [
-            "Meie"
+            "Meie. ZSS"
         ]
     },
     {
@@ -599,7 +648,9 @@
         "description": "(-nner/-ner, -scht): blind (allg. / wh 91, 121). ↑gstrupiert.",
         "sources": "[mhd blint 'blind'; zur Lautung s. Anhang 3.11]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "gstrupiert"
+        ]
     },
     {
         "term": " Bluusli",
@@ -616,7 +667,13 @@
         "sources": "[Dim. Böckli ◆ 3. BzH 1933,41]",
         "tags": [],
         "synonyms": [
-            "Fruuma"
+            "Bock zweitletzte Karte gestochen",
+            "dann noch einen Bock",
+            "Saaga",
+            "Zwätschga",
+            "Ggutscha",
+            "Jass",
+            "Schǜmbock"
         ]
     },
     {
@@ -672,9 +729,7 @@
         "description": "(p-et): ❶ braten, brutzeln (neu / Re2); SYN: brägle. ❷ Grillfest veranstalten (Dü2 Wü1 Ta We2 Gi2 Pl2).",
         "sources": "",
         "tags": [],
-        "synonyms": [
-            "brägle"
-        ]
+        "synonyms": []
     },
     {
         "term": "bradle",
@@ -684,7 +739,16 @@
         "synonyms": [
             "brùmmle",
             "muesle",
-            "müüsele"
+            "chǜschele",
+            "chüderle",
+            "gùtzle",
+            "läschple",
+            "lyyre",
+            "mùggle",
+            "schmùsle",
+            "schwaudere",
+            "schwätze",
+            "Chopf"
         ]
     },
     {
@@ -692,7 +756,9 @@
         "description": "(m, -üü-): Brombeer-Strauch (Ta2). ↑Bramböri.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Bramböri"
+        ]
     },
     {
         "term": "Bräschte ",
@@ -715,7 +781,10 @@
         "description": "(m, -ä-): ❶ Brand, Feuer (allg.); ↑Füür. ZSS: Sùne~. ❷ Vorlauf, das erste Destillat beim Schnapsbrennen: va dryyne Bränn han i itz hye Voorbrann dri taa (Haas: Pl); ↑Brennhafe. ZSS: Voor~. ❸ Ortsname bei Zumholz.",
         "sources": "[mhd brant 'Brand'; zur Lautung s. Anhang 3.11]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Füür",
+            "Brennhafe"
+        ]
     },
     {
         "term": "Brassli",
@@ -729,7 +798,9 @@
         "description": "(p-et): ❶ predigen (wh 103); ❷ schimpfen, schelten (Pl1); ↑chriege.",
         "sources": "[auch bredege (wh)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "chriege"
+        ]
     },
     {
         "term": "Brenta",
@@ -737,7 +808,8 @@
         "sources": "[auch Bränta (Üb1 He1; sds: Gu Dü Wü) ◆ Wort u. Ding in Bed.1 bald † ◆ pat brinta 'Rückentraggefäss' ◆ über die Sprachgrenzen im ganzen Alpengebiet ◆ Id 5,753; GPSR 2,800 (mit Karte)]",
         "tags": [],
         "synonyms": [
-            "Rǜggechreseli"
+            "Rǜggechreseli. ZSS",
+            "Mǜḷch·chana"
         ]
     },
     {
@@ -745,7 +817,9 @@
         "description": "(-er, -escht): ❶ breit, seitlich ausgedehnt. ❷ stark, a) gesund: denn bǜn i a par Stùne lang nüpme briita gsy (pb Spät108); ↑chäch. b) wirtschaftlich, sportlich erfolgreich: det isch er gaar nit briita (Ta2).",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "chäch"
+        ]
     },
     {
         "term": "Brodli",
@@ -760,7 +834,9 @@
         "sources": "[Id 4,1380]",
         "tags": [],
         "synonyms": [
-            "Brootheichi"
+            "Brootheichi. ❷ Knettisch",
+            "Tǜsch",
+            "bache"
         ]
     },
     {
@@ -776,7 +852,9 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "Brüetsch"
+            "Brüetsch. • Ra",
+            "Att",
+            "Mǜnch"
         ]
     },
     {
@@ -794,7 +872,9 @@
         "sources": "[auch Brùmelisùppa (Ta1 Gi1 Re2 Si1 Pl1) ◆ Suppe wird öfter scherzhaft als Ursache für körperl.-seel. Zustände aufgefasst: Brümmelisuppe 'verursacht schlechte Laune'; Trümmelsuppe 'ein Kinderspiel, Schwindel'; Gygelisuppe 'Gekicher'; hier Vermischung von Brümmeli- und Trümmelsuppe ◆ Id 7,1247/1251]",
         "tags": [],
         "synonyms": [
-            "Brocheli"
+            "Brocheli. • Raa",
+            "Helykopter",
+            "Sùppa"
         ]
     },
     {
@@ -843,7 +923,9 @@
         "description": "(f, -e): Fabrik, Arbeitsplatz in der Industrie (Re1 Ta2); no mengs chlyys Budeli (aj Rollimoos88); ↑Putigg.",
         "sources": "[Dim. Budeli (aj) ◆ zur Lautung s. Anhang 3.8]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Putigg"
+        ]
     },
     {
         "term": "buehig",
@@ -887,14 +969,18 @@
         "description": "(n, unveränd.): ❶ Büro, Geschäftsstelle ausser Haus (wh 120); ↑Putigg. ❷ Arbeitszimmer im Haus (wh 120).",
         "sources": "[auch Büro (allg2)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Putigg"
+        ]
     },
     {
         "term": "Bùttla",
         "description": "(f, -e): Hagebutte, Frucht der Heckenrose (allg1 Dü2 Gi2 Si2; sds 6,152); ▲Frùcht, ▲Struuch.  ↑Haagröösli.",
         "sources": "[auch Bùttḷ, m (sds: Pl) ◆ die Haare an den Kernen der reifen Früchte werden v. Knaben als Juckpulver verwendet (BzH 1933,41) ◆ Id 4,1914]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Haagröösli"
+        ]
     },
     {
         "term": "Buuchi",
@@ -911,7 +997,8 @@
         "sources": "[Dim. Bǜǜmli (sds: Üb We), Bǜǜmeli ◆ Id 4,1241]",
         "tags": [],
         "synonyms": [
-            "Mocke"
+            "Mocke. U-BEGRIFFE",
+            "Mǜsela"
         ]
     },
     {
@@ -926,7 +1013,10 @@
         "description": "(f, -e): ❶ Bürste. ↑Streeḷ. ZSS: Haar~. ❷ Kehrbesen (sds 7,96: Gu UL He We OL); ▲Pùtzzüüg. ↑Stùbebääse. ZSS: Bode~, Fägg~, Gaartebǜǜrschteli, Haar~, Stùbe~, Zannbǜǜrschteli.",
         "sources": "[Id 4,1609]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Streeḷ",
+            "Stùbebääse"
+        ]
     },
     {
         "term": "Bybla",
@@ -943,7 +1033,7 @@
         "sources": "[zu Byga; zu -eta s. Huuffeta ]",
         "tags": [],
         "synonyms": [
-            "Tǜscha"
+            "Tǜscha. ZSS"
         ]
     },
     {
@@ -965,7 +1055,9 @@
         "description": "(-er, -scht): beissend, bes. Verstärkung für kalt: byyssig chalt isch es gsyy ù trüeb (pb Verse21); ↑määrterlich.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "määrterlich"
+        ]
     },
     {
         "term": "Chäärn·sǜǜffa ",
@@ -1009,7 +1101,9 @@
         "description": "(m, unveränd.): Glockenschwengel (allg1 Üb2; sds 5,43 / wh 163, 184); ▲Trichela. ↑Gglütt.",
         "sources": "[auch Chaale (sds: Gu) ◆ veraltend ◆ zu ahd chall�n, mhd kallen 'rufen', vgl. engl call ◆ Id 3,194: CH]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Gglütt"
+        ]
     },
     {
         "term": "Chammla ",
@@ -1017,7 +1111,8 @@
         "sources": "[† ◆ zu mhd kam(b)e 'Kamm; Fusseisen' (Id) ◆ Id 3,299; Stucki 1917,184: Chami ]",
         "tags": [],
         "synonyms": [
-            "Trüegla"
+            "Trüegla. • Ra",
+            "Häḷsig"
         ]
     },
     {
@@ -1025,21 +1120,27 @@
         "description": "(f, -e): ❶ Kappe, Mütze (Gu1 Dü1 Fr2 Ta Re2 Pl1 Ss1 / wh 72, 189); ▲Bchliidig. ↑ Beisbooltschäppḷ, Hübi, Tätschli, Tschäppḷ. ZSS: Chüerchäppi, Oore~, Tätsch~, Tschùggḷ~, Tschùmeli~, Zǜpfeli~. ❷ Giebelwalm, Teilwalm am Dach (Anderegg 1,295). • Ra.: das nǜmen i ùf my Chappa meine Schuld (Ta2).",
         "sources": "[Dim. Chappeli (wh), Chäppli (ms), Chäppi (Gu1 Wü1 He1 Si1) ◆ 2. Anderegg 1,295]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Beisbooltschäppḷ"
+        ]
     },
     {
         "term": "Charer ",
         "description": "(m, unveränd.): Fuhrmann, bes. auf dem Bauernhof (wh 184). ↑Puur.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Puur"
+        ]
     },
     {
         "term": "Chaschte·pusseta ",
         "description": "(f, -e): Kastenwiege für gr. Bébés (Ta1). ↑Wäägeli.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Wäägeli"
+        ]
     },
     {
         "term": "chätzele",
@@ -1062,14 +1163,18 @@
         "description": "(f, -e): Kerze (allg.); ↑ Cheerzestaaḷ, Cheerzeständer, Täägḷ, Tahe. ZSS: Pfùtzercheerzli, Wättercheerzli.",
         "sources": "[auch Chöörza (Üb), Dim. Cheerzli (allg.)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Cheerzestaaḷ"
+        ]
     },
     {
         "term": "cheese",
         "description": "(g-et): käsen, Käse herstellen (allg. / wh 211); dobe hii si gcheeset ù gnydlet, gouchnet ù zigeret (pm 14); ▲wärche. ↑ nydle, ouchne, zigere. ZSS: uus~.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "nydle"
+        ]
     },
     {
         "term": "Chees·roùft",
@@ -1099,7 +1204,9 @@
         "description": "(g-et): durch Lockruf herbeilocken, bes. Haustiere (pb S-1a); [der Wǜrt] het pfüüferlet, ass wenn er de Tube chetteti (vs GuC91); ↑antere.",
         "sources": "[zu ahd quetten, chetten 'anreden, begrüssen' (Id) ◆ Id 3,569: BE-OL, FR, GR, Visp]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "antere"
+        ]
     },
     {
         "term": "Chiib",
@@ -1109,7 +1216,9 @@
             "curse-word"
         ],
         "synonyms": [
-            "Flära"
+            "Flära",
+            "dumme Sache",
+            "Ùngfeeḷ"
         ]
     },
     {
@@ -1135,7 +1244,9 @@
         "description": "(-er, -scht): kindlich. ↑jùng.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "jùng"
+        ]
     },
     {
         "term": "Chiubi",
@@ -1157,7 +1268,8 @@
         "sources": "[urspr. Dim. von Chlammera ◆ Id 3,644]",
         "tags": [],
         "synonyms": [
-            "Chlempa"
+            "Chlempa",
+            "Wäsch"
         ]
     },
     {
@@ -1173,7 +1285,9 @@
         "sources": "[auch Chleid (Gu / Stalder), Dim. Chliidli (Ta2)]",
         "tags": [],
         "synonyms": [
-            "Pantḷ"
+            "Pantḷ. TEILE",
+            "Faane",
+            "abnää"
         ]
     },
     {
@@ -1182,7 +1296,8 @@
         "sources": "[auch Kliiperli (Pl1), Chlypper (pb) ◆ zu chliipe ◆ Id 3,615]",
         "tags": [],
         "synonyms": [
-            "Ackliiper"
+            "Ackliiper. Haar",
+            "Frysuur"
         ]
     },
     {
@@ -1201,7 +1316,8 @@
             "Chlùngla",
             "Chrùgla",
             "Chrùntscheli",
-            "Pongpong"
+            "Pongpong. Röli",
+            "Chnùbḷ"
         ]
     },
     {
@@ -1209,7 +1325,10 @@
         "description": "(-ner/chlynner, -scht/ chlynscht): klein (allg.; sds 4,163 / wh 60, 109, 166, 191); ANT: grooss. ↑ myggerig, tschùggeret, vùrzwoorgget. • Ra.: da längt my Chlynschta hohe Karte mit kl. Trumpf stechen beim Jass (Dü1); ↑Jass.",
         "sources": "[auch chlynn (wh 191: nur Adv.; als Adj. jung, aus flekt. Form wieder eingeführt) ◆ mhd klein(e) 'zierlich, fein'; -yy- wohl hyper-aleman ◆ Id 3,650]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "myggerig",
+            "Jass"
+        ]
     },
     {
         "term": "Chlyy·vee",
@@ -1243,16 +1362,16 @@
         "description": "(m, unveränd.): ❶ astiges Holzstück (Gi1); SYN: Chnǜder. ❷ Erdknollen (Gi1); SYN: Chnǜder.",
         "sources": "[mhd knorre 'Knoten, Auswucks, zB an Bäumen, Körper'; vgl. hochdt knorrig ]",
         "tags": [],
-        "synonyms": [
-            "Chnǜder"
-        ]
+        "synonyms": []
     },
     {
         "term": "chnöǜlinge ",
         "description": "(Part.): kniend, auf den Knien (wh 77). ↑sitzlinge.",
         "sources": "[zu Chnöy; zu -linge s. blǜntslinge ]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "sitzlinge"
+        ]
     },
     {
         "term": "chnǜtsche",
@@ -1260,7 +1379,9 @@
         "sources": "[mhd knützen, knüsten 'zusammendrücken, zerquetschen' ◆ Id 3,772]",
         "tags": [],
         "synonyms": [
-            "ässe"
+            "ässe. ❸ rennen",
+            "davonlaufen",
+            "springe"
         ]
     },
     {
@@ -1284,7 +1405,9 @@
         "description": "(f, -ene): Kälte (wh 94); ▲Wätter. ANT: Weermi. ↑ Gfröörni, Rüüchi.",
         "sources": "[auch Chouti (wh: \"jüngste Gen. in SE\" / heute nicht mehr)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Gfröörni"
+        ]
     },
     {
         "term": "chööle",
@@ -1292,7 +1415,9 @@
         "sources": "[auch choole (We1 Re1), chöölere (Fr1) ◆ Wort u. Tätigkeit bald † ◆ 1. zu Choola; 2. zu Chooḷ 'Kohl' ◆ Id 3,208/212; BzH 1933,39: 'Himbeerlaub als Ziegenfutter']",
         "tags": [],
         "synonyms": [
-            "lùùbe1"
+            "lùùbe1",
+            "wärche",
+            "frässe"
         ]
     },
     {
@@ -1301,7 +1426,8 @@
         "sources": "[Dim. Chöörbli (Ta1) ◆ Id 3,451]",
         "tags": [],
         "synonyms": [
-            "Chratte"
+            "Chratte. ZSS",
+            "Jass"
         ]
     },
     {
@@ -1309,7 +1435,9 @@
         "description": "(f, -e): zweizinkige Garbengabel (sds 8,195); ↑Äärnt.",
         "sources": "[auch Choorgäbeli (sds: UL He Gi), Choorngabla (sds: See) ◆ Id 2,59]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Äärnt"
+        ]
     },
     {
         "term": "chöpfig ",
@@ -1348,7 +1476,9 @@
         "description": "(n, -eni): Kügelchen der Halskette, Glasperle, Koralle (wh 71, 136). ↑Stiindli.",
         "sources": "[ev. zu mhd koralle 'Koralle' (Id) ◆ Id 3,807]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Stiindli"
+        ]
     },
     {
         "term": "Chränzli·tracht",
@@ -1356,7 +1486,8 @@
         "sources": "[vgl. Zeichnung S.120]",
         "tags": [],
         "synonyms": [
-            "Chrützgangstracht"
+            "Chrützgangstracht",
+            "Bruuch"
         ]
     },
     {
@@ -1373,7 +1504,9 @@
         "description": "(n, kein Pl.): nur in • Ra.: Chreezipùḷver mache etwas/jmdn. auf den Schultern tragen (sds 5,76: Wü Ta Pl); ↑chreezipùggle.",
         "sources": "[† ◆ Id 3,927]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "chreezipùggle"
+        ]
     },
     {
         "term": "chriege",
@@ -1390,7 +1523,19 @@
             "senkle",
             "uufbigääre",
             "uus·cheere",
-            "zangge"
+            "zangge. abpùtze",
+            "bredige",
+            "flegere",
+            "fǜǜrhaa",
+            "lewytte",
+            "mente",
+            "sprätzle",
+            "uusflegere",
+            "uusrüeffe",
+            "vùrwyyse",
+            "wättere",
+            "zanken",
+            "abchanzle"
         ]
     },
     {
@@ -1398,7 +1543,9 @@
         "description": "(m, -üe-): Pfannkuchen mit Kirschen (Thürler). ↑Pfouchueche.",
         "sources": "[BzH 1933,42]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Pfouchueche"
+        ]
     },
     {
         "term": "chriisne",
@@ -1420,7 +1567,8 @@
         "sources": "[auch Chröömli (Fr2 Ta1 Gi2 Ss1) ◆ zu Chraam; doch -öö- aussergewöhnl. für FR; ev. von LU]",
         "tags": [],
         "synonyms": [
-            "Chraam"
+            "Chraam",
+            "Süssigkeit"
         ]
     },
     {
@@ -1435,7 +1583,9 @@
         "description": "(f, -e): Menge, die in einen Krug passt: bald isch a Chruegeta Schwarza ùf ùm Tǜsch gsy (pm 73); ↑ Blatteta, Mengi, Tùmmerta.",
         "sources": "[zu Chrueg; zu -eta s. Choorbeta ]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Blatteta"
+        ]
     },
     {
         "term": "chrǜngele",
@@ -1443,7 +1593,9 @@
         "sources": "[auch chringele (Gu1) ◆ bald † ◆ zu mhd krinc, -ges 'Kreis' ◆ Id 3,833: chringle 'ringeln' (AG, SO); FR fehlt]",
         "tags": [],
         "synonyms": [
-            "ringle"
+            "ringle. /",
+            "chlǜngele",
+            "Tradla"
         ]
     },
     {
@@ -1452,7 +1604,9 @@
         "sources": "[Dim. Chrüttli ◆ Id 3,883; vgl. SI-Wb: allz dǜrenandere wi Chrut ù Chabis ]",
         "tags": [],
         "synonyms": [
-            "Graas"
+            "Graas. U-BEGRIFFE",
+            "Blueme",
+            "ùberenùber"
         ]
     },
     {
@@ -1489,7 +1643,9 @@
         "sources": "[auch Chùùchla (wh) ◆ † ◆ ahd chšchela 'Spinnrocken' ◆ Id 3,364]",
         "tags": [],
         "synonyms": [
-            "Chùnkḷstäcke"
+            "Chùnkḷstäcke. /",
+            "Häḷbli",
+            "spine"
         ]
     },
     {
@@ -1507,7 +1663,14 @@
             "uuspladere",
             "vùraate",
             "vùrschnäpfe",
-            "vùrzapfe"
+            "vùrzapfe. ga) sääge",
+            "schnädere",
+            "vùrlafere",
+            "klatschen",
+            "grossartig auftreten",
+            "fäḷtele",
+            "dǜǜrnää",
+            "plodere"
         ]
     },
     {
@@ -1524,7 +1687,9 @@
         "description": "(m, -ä-): Kuhstall (sds 7,210: Ta). ↑Lääger.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Lääger"
+        ]
     },
     {
         "term": "Chǜḷber",
@@ -1542,7 +1707,8 @@
         "tags": [],
         "synonyms": [
             "Fridhoof",
-            "Tootehoof"
+            "Tootehoof",
+            "Chǜḷcha"
         ]
     },
     {
@@ -1558,7 +1724,7 @@
         "sources": "[Lautung eig. Chǜng-gù ◆ lat cuninculus 'Kaninchen' ◆ Id 3,326: CH]",
         "tags": [],
         "synonyms": [
-            "Chùneli"
+            "Chùneli. ❷ spött. für übermütige"
         ]
     },
     {
@@ -1567,7 +1733,8 @@
         "sources": "[auch Chùppala (Re1 Si1 Ss1) ◆ veraltet ◆ mhd Koppel 'Hundemeute; Haufen; Schar'; zu lat c�pula 'Band' (Kluge) ◆ Id 3,405: 'Menge zusammengehöriger Dinge, zusammendrängende Schar']",
         "tags": [],
         "synonyms": [
-            "Tschǜppeli"
+            "Tschǜppeli",
+            "Ragleta"
         ]
     },
     {
@@ -1576,7 +1743,8 @@
         "sources": "[† ◆ Herkunft unklar; ev. zu Chnüssi 'Knoten, Verdickung' (Id 3,761; dwb: Knaus) ◆ fehlt so in Ma-Wbb]",
         "tags": [],
         "synonyms": [
-            "Mǜǜrggi"
+            "Mǜǜrggi",
+            "Roùft"
         ]
     },
     {
@@ -1633,7 +1801,9 @@
         "description": "(Part.): dann, darauf: er hät de eem va de Chnächte gschruo (Stalder 1819: OL); de hesch de Glück u Säge! (vs 1913,5); ↑denù. • Ra.: de wooḷ dann erst recht, trotzdem: aber wan es dù endlich naaggla hät, de wouw! (fa Religion).",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "denù"
+        ]
     },
     {
         "term": "dedǜǜr·schlüüffe",
@@ -1641,7 +1811,10 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "yymege"
+            "yymege",
+            "bestehen",
+            "überstehen",
+            "preschtiere"
         ]
     },
     {
@@ -1678,7 +1851,9 @@
             "dertwǜle",
             "dedǜǜrtwǜle",
             "wyletemm",
-            "zwǜschenyhi"
+            "zwǜschenyhi. dǜǜr1",
+            "wylet",
+            "awägg"
         ]
     },
     {
@@ -1686,7 +1861,9 @@
         "description": "(Part.): dort (allg. / wh 164); as par Taage hie ùn as par Taage dette (fa Religion); det ay isch schöön (Si1); ↑daa. • Ra.: det dedǜǜr was das anbelangt: det dedǜǜr isch er scho a bitz a Hayduck (Ta1).",
         "sources": "[auch dett, det (Wü Üb1 He1 We2 OL1 Gi2 Si2 / wh 147), deerte (Gi1), dert (sds 6,101: We) ◆ zu mhd dert; erweitert wie ält. hochdt dorten (Id) ◆ Id 13,1696: in FR det, dette ]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "daa"
+        ]
     },
     {
         "term": "devaa·stùùbe",
@@ -1719,7 +1896,8 @@
         "sources": "[Id 8,1357]",
         "tags": [],
         "synonyms": [
-            "hase"
+            "hase",
+            "fliehen"
         ]
     },
     {
@@ -1736,14 +1914,19 @@
         "description": "(Pron.): ❶ dich, refl. (allg.); angschlaage dyer (wh 196); vgl. Anhang 2. ❷ dich, betont, Dat./Akk. des Personalpronomens ↑dùù; ù no epis, Wili, phäbs fùr dier (ms 116); ❸ ihr, betont, Lautvariante des Personalpronomens ↑ier; (d)ier hiit as schöös Yyggricht (Ss1); vgl. Anhang 2.",
         "sources": "[3. das d- der Form dier 'ihr' erklärt sich aus Lautanalogie mit Bed.1 u. 2; überdies mag Einwirkung falscher Worttrennung mit im Spiele sein, indem Formen wie wiiter 'wollt ihr' als wiit der aufgefasst wurden (wh 196) ◆ sds 3,210]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "dùù",
+            "ier"
+        ]
     },
     {
         "term": "dischiniere",
         "description": "(tischiniert): schnell essen, verschlingen (Pl1). ↑schǜble.",
         "sources": "[Id 13,1889]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "schǜble"
+        ]
     },
     {
         "term": "diss",
@@ -1788,7 +1971,9 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "fùngge"
+            "fùngge. ❷ übertr",
+            "viel",
+            "produktiv"
         ]
     },
     {
@@ -1797,7 +1982,8 @@
         "sources": "[Id 5,626 nur: überbränne (GR)]",
         "tags": [],
         "synonyms": [
-            "schwiize"
+            "schwiize",
+            "lööse"
         ]
     },
     {
@@ -1846,7 +2032,9 @@
         "description": "(Part.): überall, durchwegs (Gi1 Re1 / wh 54, 134); dr Boden isch nit mǜnder hörta ù chrùma ù pùggleta weder dǜrewäg i dem Jamertaal (pb Isi8); ↑ Oort (an alen), wythii.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Oort"
+        ]
     },
     {
         "term": "dǜrzoge",
@@ -1867,7 +2055,10 @@
         "description": "(Part.): a) eher, zuvor (allg. / wh 169, 176, 193); si isch eener aachoo (Si1). ↑zeersch. b) früher: eener sy grossi Fueder Chabis ù Häpere vam ùnnerlann wùha gfaare (pm 19). • Ra.: eener vǜri früher, einst (Wü2 Fr1 Ta1 He2 Si1); das Wort «Chnächtetoed» han i eener vǜri no mithii köert (pb Isi9); ↑zäḷbisch.",
         "sources": "[auch eender (Wü2 Fr1 He2 Si1 / wh)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "zeersch",
+            "zäḷbisch"
+        ]
     },
     {
         "term": "eerpe",
@@ -1899,7 +2090,9 @@
         "description": "(n, -eni): gelbblühende Blume, bes. Troll-, Sumpfdotterblume (sds 6,117f: Gu). ↑Ankebunya.",
         "sources": "[Id 5,72]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Ankebunya"
+        ]
     },
     {
         "term": "eis",
@@ -1958,7 +2151,9 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "Echiss"
+            "Echiss. ZSS",
+            "saurer",
+            "Wyy1"
         ]
     },
     {
@@ -1974,7 +2169,8 @@
         "sources": "[auch Fäger (wh) ◆ zu mhd fëgen 'scheuern, fegen' ◆ Id 1,687]",
         "tags": [],
         "synonyms": [
-            "Bääse"
+            "Bääse",
+            "Jass"
         ]
     },
     {
@@ -1984,7 +2180,9 @@
         "tags": [],
         "synonyms": [
             "Gfaar",
-            "Poḷta"
+            "Poḷta",
+            "Eselei",
+            "Fescht"
         ]
     },
     {
@@ -1992,7 +2190,9 @@
         "description": "(k. Steig.): letztjährig, aus dem Vorjahr: färnegi Öpflen im hinderschte Chäller, dǜǜr ù tǜǜr verfuulet (pb Verse70); ↑fäär.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "fäär"
+        ]
     },
     {
         "term": "Fach",
@@ -2041,7 +2241,8 @@
             "hinderlischtig",
             "lingg",
             "schynnheilig",
-            "vùrschliikt"
+            "vùrschliikt. ANT",
+            "hinderrùcks"
         ]
     },
     {
@@ -2058,7 +2259,7 @@
         "tags": [],
         "synonyms": [
             "Fasḷschwyy",
-            "Springer"
+            "Springer. ❷ Familienname Fasel"
         ]
     },
     {
@@ -2067,7 +2268,8 @@
         "sources": "[auch Pfärta (pb) ◆ ält. hochdt pfette, aus lat patena 'Firstbaum' (Kluge); f- statt pf- ev. aufgrund falscher Auflösung von *d Pfätta in d Fätta ◆ Id 5,1202]",
         "tags": [],
         "synonyms": [
-            "Fǜrscht"
+            "Fǜrscht",
+            "Raafe"
         ]
     },
     {
@@ -2098,21 +2300,27 @@
         "description": "(n, kein Pl.): Fieber (allg. / wh 69); wenn er nit archlǜpft wäge 39 Grad Fieber mit a bitz Nǜǜscha ù Halswee (pb Isi39); ▲Chrankiit. ↑ Angyyna, Grypp, Jööchi, Schärrööti. ZSS: Mǜḷch~.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Angyyna"
+        ]
     },
     {
         "term": "fiischterlinge",
         "description": "(Part.): bei Dunkelheit, im Finstern: z fiischterlinge (wh 77); z fiischterùm het mù gmeeit ù z fiischterùm het mù tǜschet (pm 17); [d Zwärge] tüegi fiischterlings mälhen ù d Göpse löese (pb Spät70); ↑fiischter.",
         "sources": "[auch fiischterlings (pb), z fiischterùm (pm) ◆ zu fiischter; zu -linge s. blǜntslinge ]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "fiischter"
+        ]
     },
     {
         "term": "Finger·böri",
         "description": "(n, -eni): Fingerbeere (Re1 / pb S-B). ↑Finger.",
         "sources": "[auch Fingerberi (pb)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Finger"
+        ]
     },
     {
         "term": "Firmgotta",
@@ -2128,21 +2336,27 @@
         "tags": [
             "curse-word"
         ],
-        "synonyms": []
+        "synonyms": [
+            "Vee"
+        ]
     },
     {
         "term": "Flächter·strou",
         "description": "(n, kein Pl.): Flechtstroh (wh 132). ↑flächte.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "flächte"
+        ]
     },
     {
         "term": "flänschig",
         "description": "(-er, -scht): durchweicht, abgestanden, bes. Salat: dia het fùr ds Lääbe gäär flänschiga Salaat (We2 Re1); ↑weich.",
         "sources": "[ev. zu mhd vlans 'Mund', urspr. ev. 'vorgekaut, mundgerecht'; verwandt mit flennen (dwb) ◆ fehlt in Ma-Wbb]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "weich"
+        ]
     },
     {
         "term": "flegere",
@@ -2150,7 +2364,14 @@
         "sources": "[ev. zu Flaag; vgl. schwzdt plegere zu Blaag ◆ fehlt in Ma-Wbb]",
         "tags": [],
         "synonyms": [
-            "strubuusse"
+            "strubuusse",
+            "von Gegenstand",
+            "schimpfen",
+            "fluchen",
+            "sawatte1",
+            "chäre",
+            "chiibe",
+            "Flaag"
         ]
     },
     {
@@ -2158,14 +2379,20 @@
         "description": "(n, kein Pl.): Fleisch (allg. / wh 172, 187); ▲Spyys, ▲Tier. U-BEGRIFFE: Ggrǜǜkts, Rǜnnerigs, Schwynigs, Wǜḷd, Wùùrscht. / Anterggùùt, Bache, Blätzli, Braate, Chǜnnpackli, Chùttla, Frǜsches, Fryggḷ, Fyle, Ghackets, Gnaagi, Gschnätzlets, Hama, Läbera, Laffli, (suura) Mocke, Nierli, Ragù, Schaafschygo, Späck, Täḷpli, Utter, Zùnga, etc. ↑Ggeeder. / ↑metzgge. • Ra.: frǜsches Fliisch Siedfleisch (Dü2 Pl1); ↑Frǜsches.",
         "sources": "[auch Fleisch (Gu)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Ggeeder",
+            "metzgge",
+            "Frǜsches"
+        ]
     },
     {
         "term": "flööze",
         "description": "(g-et): flössen, Holz auf dem Wasser transportieren (ML1 Ss1); es esch für z'flötze grad recht vehl Wasser gsi (FZ 10.5.1865); ↑fäḷdere.",
         "sources": "[auch flöösse (Ta1 He1), flöössne (We1) ◆ mhd floe\u000fen 'fliessen machen; hinabschwemmen' ◆ Id 1,1214]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "fäḷdere"
+        ]
     },
     {
         "term": "flueche",
@@ -2191,7 +2418,7 @@
         "sources": "[auch Flöiga (Gu) ◆ 2. Trachten 117]",
         "tags": [],
         "synonyms": [
-            "Mǜllervogḷ"
+            "Piita"
         ]
     },
     {
@@ -2206,7 +2433,9 @@
         "description": "(-er, -scht): föhnig, mit Föhnwind: as isch tou föönig gsyy (He1). ↑bysne.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "bysne"
+        ]
     },
     {
         "term": "förchte",
@@ -2232,7 +2461,9 @@
         "sources": "[auch fotzle (Ta1), fǜtze (Ss1) ◆ zu Fotzl, also 'sich wie ein Fötzel benehmen' ◆ Id 1,1157: Bed.2 CH]",
         "tags": [],
         "synonyms": [
-            "zylendere"
+            "zylendere. ❷ ausgelassen sein",
+            "a) necken",
+            "höḷke"
         ]
     },
     {
@@ -2288,7 +2519,7 @@
         "tags": [],
         "synonyms": [
             "Fröyndyn",
-            "Ggopyna"
+            "Ggopyna. vgl. Anhang 1"
         ]
     },
     {
@@ -2311,7 +2542,8 @@
         "sources": "[zu Fǜdle ◆ Id 3,1029: 'hüftschwingend gehen; stinken' (Stalder: Inner-CH)]",
         "tags": [],
         "synonyms": [
-            "täsele"
+            "Fǜdle",
+            "stiiche"
         ]
     },
     {
@@ -2320,7 +2552,8 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "Laadùng"
+            "Laadùng. • Raa",
+            "Bùùrdi"
         ]
     },
     {
@@ -2328,7 +2561,9 @@
         "description": "(m, -e): a) Fussweg, Pfad (allg.); b) Viehweglein in den Bergen (sds 6,73: Ta); ↑Treeja.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Treeja"
+        ]
     },
     {
         "term": "Füflyber",
@@ -2367,7 +2602,7 @@
         "tags": [],
         "synonyms": [
             "Fätta",
-            "Fǜrschthoḷz"
+            "Fǜrschthoḷz. ZSS"
         ]
     },
     {
@@ -2376,7 +2611,8 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "aprene"
+            "aprene",
+            "tüüfḷhiile"
         ]
     },
     {
@@ -2391,7 +2627,9 @@
         "description": "(Part.): fünfmal (allg.). ↑Zaaḷ.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Zaaḷ"
+        ]
     },
     {
         "term": "fǜǜr·choo",
@@ -2399,7 +2637,8 @@
         "sources": "[auch vǜǜrchoe (pb)]\u000b",
         "tags": [],
         "synonyms": [
-            "ggriise"
+            "ggriise. ❷ vorne durchgehen",
+            "lääbe"
         ]
     },
     {
@@ -2421,7 +2660,9 @@
         "description": "(g-et): ärgern: as fuxt sa, aß iira denn epis aso Natüürlichs nit sälber i Siin choe isch (pb Ana 123); ↑pigge.",
         "sources": "[hochdt fuchsen, dessen Herkunft unsicher ◆ Id 1,659]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "pigge"
+        ]
     },
     {
         "term": "Fyla",
@@ -2444,7 +2685,9 @@
         "description": "(m, -e): Fixstern, Sonne (Pl1). ↑Sùna.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Sùna"
+        ]
     },
     {
         "term": "Gaade",
@@ -2455,7 +2698,12 @@
             "Chrome",
             "Gänterli",
             "Pùffchämmerli",
-            "Reduy"
+            "Reduy. Bǜni",
+            "Remyse",
+            "Soller. ❷ Vorratsraum",
+            "hinter der Küche",
+            "in Berghütten",
+            "Äschterich"
         ]
     },
     {
@@ -2511,7 +2759,8 @@
         "sources": "[1. Wort u. Ding veraltet ◆ Herkunft unbekannt ◆ Id 2,479: Geschner (CH), Gescher (nur Schwb.)]\u000b",
         "tags": [],
         "synonyms": [
-            "Pfaneblätz"
+            "Pfaneblätz. Schwùmm. ZSS",
+            "Hùdḷ"
         ]
     },
     {
@@ -2520,7 +2769,8 @@
         "sources": "[Bed.2 nur FR; frz je suis cuit 'müde; betrunken']\u000b",
         "tags": [],
         "synonyms": [
-            "dǜri"
+            "dǜri",
+            "choche"
         ]
     },
     {
@@ -2537,14 +2787,18 @@
         "description": "(-er, -scht): ❶ geädert, vom Fleisch: ggeederets Flaag Fliisch (Wü1); ❷ stark, sehnig, von Person: a Maa i de böschte Jaar, gederga ù ggwǜǜrbige ù ging i de Sätz (pb Isi37); ↑staarch.",
         "sources": "[auch gederg (pb), ggeederet (Wü1) ◆ zu mhd ge-äder 'Muster, Netz aus Adern']\u000b",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "staarch"
+        ]
     },
     {
         "term": "Gflǜgḷ",
         "description": "(n, kein Pl.): Geflügel; ▲Gficht. U-BEGRIFFE: Gous, Huen, Pfou, Purytta, Truthaan. TEILE: Fächte, Fädera, Flumm, Schnabḷ. ↑Vogḷ.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Vogḷ"
+        ]
     },
     {
         "term": "Gfrier",
@@ -2552,7 +2806,8 @@
         "sources": "[auch Gfrieri, f (Si2) ◆ fehlt in Ma-Wbb, dwb nur: Gefrier, f 'Frost' (Bayern)]\u000b",
         "tags": [],
         "synonyms": [
-            "Chüeli"
+            "Chüeli",
+            "Frygoor"
         ]
     },
     {
@@ -2560,16 +2815,16 @@
         "description": "(m, -e): ❶ Krähe, Rabenvogel (allg. / wh 155, 183); Doolen ù Ggaaggere sy ùmenanni gschosse (pm 103); de Phylypp isch nit de einzig Bueb gsyy, wa de Ggaaggere nahighääbe het (MaSchaller 97); ▲Vogḷ. SYN: Chreeja. ❷ a) bösartiger Mensch (Gi2); b) extrem magere Person: wie ne Gagger (Id); vgl. Anhang 1. ❸ Alkohol-Rausch (Dü1); SYN: Stǜǜrni.",
         "sources": "[auch Ggaaggera, f (Wü2 Üb1 / pb) ◆ lautmalend nach Schrei des Vogels ◆ Id 2,164: 1. männl. nur BE-OL, FR; 2.b) nur FR]\u000b",
         "tags": [],
-        "synonyms": [
-            "Chreeja"
-        ]
+        "synonyms": []
     },
     {
         "term": "Ggaffi·gǜǜrgeler",
         "description": "(m, unveränd.): Kaffetrinker (Id). ↑sǜǜrggele.",
         "sources": "[zu gùùrgle 'trinken' ◆ Id 2,418: nur FR]\u000b",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "sǜǜrggele"
+        ]
     },
     {
         "term": "Ggäggeler",
@@ -2585,7 +2840,8 @@
         "tags": [],
         "synonyms": [
             "Garoda",
-            "Ùberstrùmpf"
+            "Ùberstrùmpf",
+            "Schue"
         ]
     },
     {
@@ -2611,7 +2867,9 @@
         "description": "(n, -eni): vergittertes Türchen, Gattertor zur Weide: as holzigs Chäschtli mit zweie Ggättertöerleni (Kolly 19); ↑Ggätter.",
         "sources": "[auch Ggättertöerli (Kolly)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Ggätter"
+        ]
     },
     {
         "term": "ggegget",
@@ -2648,7 +2906,8 @@
             "päggere",
             "schlǜcke",
             "schnapse",
-            "schnäpsle"
+            "schnäpsle",
+            "chrüttere"
         ]
     },
     {
@@ -2657,7 +2916,8 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "Lääger"
+            "Lääger",
+            "Schlafstelle für Menschen"
         ]
     },
     {
@@ -2675,7 +2935,9 @@
         "sources": "[wohl von Lùmpe 'Lappen' ◆ Id 3,1278: nur FR]",
         "tags": [],
         "synonyms": [
-            "plùmperet"
+            "plùmperet",
+            "aḷt",
+            "vùrbruucht"
         ]
     },
     {
@@ -2684,6 +2946,8 @@
         "sources": "[auch gglǜschtele (Dü1 Gi2 Ss2) ◆ 1. zu mhd lüsten 'begehren, verlangen'; 2. mhd lustern 'lauschen; auflauern' ◆ gleiches Partizip wie lǜschterle, deshalb wohl Überschneidungen ◆ Id 3,1480: 1. fehlt; 2.a) nur FR, WS]",
         "tags": [],
         "synonyms": [
+            "schwäckle. ❷ lauern",
+            "a) spähen",
             "schwäckle"
         ]
     },
@@ -2692,7 +2956,9 @@
         "description": "(m, -e): Cowboy (Dü2). ▲Pruef. ↑yndyaanerle.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "yndyaanerle"
+        ]
     },
     {
         "term": "Ggolyss",
@@ -2709,7 +2975,9 @@
         "description": "(Part.): gegen die Laufrichtung (Sport / Üb2 Ta2). ↑ggonter-pyee.",
         "sources": "[zu frz contre-pied 'gegen die Laufrichtung']",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "ggonter-pyee"
+        ]
     },
     {
         "term": "Ggorna",
@@ -2744,21 +3012,27 @@
         "description": "(n, -eni): Händlerin, Marktfrau (pk). ↑ Grǜtzermannli.",
         "sources": "[auch Grämplerfroueli (pk)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Grǜtzermannli"
+        ]
     },
     {
         "term": "Ggrùch",
         "description": "(m, -ǜ-): Geruch (allg.). ↑Gschmack.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Gschmack"
+        ]
     },
     {
         "term": "Ggrüüsch",
         "description": "(n, unveränd.): Geräusch, Lärm: da köören i va de Zybegg här as Grüüsch (pm 103); ↑Läärme.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Läärme"
+        ]
     },
     {
         "term": "Ggùfe·chǜssi",
@@ -2789,7 +3063,7 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "ggùmpe"
+            "ggùmpe. ❷ trippeln"
         ]
     },
     {
@@ -2797,7 +3071,9 @@
         "description": "(m, -e): Coupe, Eis mit Früchten u. Sahne (Gu1); as Ggüppi ga pigge ein Eis essen gehen (neu / Ta2); ↑Glassa.",
         "sources": "[auch Ggüppi (Ta2)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Glassa"
+        ]
     },
     {
         "term": "Ggüschola",
@@ -2812,7 +3088,9 @@
         "sources": "[auch Ggutschi (Gu1 Dü2 Wü1 Ta2 We2 Gi Re Si Ss2; sds: Fr), Ggutscheli (Wü2 We1 Pl) ◆ b) † ◆ mhd gutsche 'Ofenbank', wohl über ital cuccia aus ält. frz couche 'Liege'; aus lautl. Gründen kaum direkt aus pat kutse (Currat) ◆ Id 2,564]",
         "tags": [],
         "synonyms": [
-            "Waagli"
+            "Waagli",
+            "kl. Bett auf Rädchen",
+            "Bettli1"
         ]
     },
     {
@@ -2820,7 +3098,10 @@
         "description": "(-et): heulen, a) jaulen von Hunden (sds 8,120: Ta Pl; wh 67); ggüünen ù jousse wyn a Hùnn (pb S-2); ↑brüele. b) winseln von Menschen: di ganzi Nacht het er a kis Ùùg chene zuetue va Schmärze, ù het oni Ùnderbrùùch pyschtet ù ggüünet ù si tröelt im Bett (Kolly 58); ↑ggygge.",
         "sources": "[mhd ginen, gënen 'Maul offen haben; gähnen' ◆ Id 2,334: 'heulen, laut beklagen' (nur FR)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "brüele",
+            "ggygge"
+        ]
     },
     {
         "term": "Ggüüss",
@@ -2828,7 +3109,8 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "Ggyx"
+            "Ggyx",
+            "Päägg"
         ]
     },
     {
@@ -2861,16 +3143,16 @@
         "description": "(-er, -escht): gewitzt, schlau: aber iina derva isch ganz a gwitzta Chnöbù gsy (fa Religion); ↑gschǜcht.",
         "sources": "[auch ggwyxt (We1) ◆ zu mhd witze 'Wissen, Verstand']",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "gschǜcht"
+        ]
     },
     {
         "term": "Ggwùnder·fitz",
         "description": "(m, -e): ❶ Neugier (pb S-8); SYN: Ggwùnder. ❷ neugieriger Mensch (pb S-8); SYN: Wùndernaasa.",
         "sources": "",
         "tags": [],
-        "synonyms": [
-            "Ggwùnder"
-        ]
+        "synonyms": []
     },
     {
         "term": "Ggyggaara",
@@ -2884,7 +3166,10 @@
         "description": "(-er, -scht): a) mit einem Haken versehen, gekrümmt (He1); ↑chrùmm. b) gerankt, verzweigt: o bi üüs git is mengs gghaaggets, mengs wachst zwäärisch (pb Isi8); c) widerwärtig, boshaft (He1); ↑hassig.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "chrùmm",
+            "hassig"
+        ]
     },
     {
         "term": "ghiidig",
@@ -2892,7 +3177,11 @@
         "sources": "[auch ggiidig (Ta2 Re1), kiidig (wh) ◆ veraltend ◆ zu mhd gehei 'Brand, Hitze; Trockenheit'; -d- zur Überbrückung der aufeinandertreffenden Vokale (*gehei-ig), ev. in Anlehnung an Heide eingeschoben (Id; dwb) ◆ Id 2,985: gheidig (BE-OL, GR-Rheinwald); FR fehlt]",
         "tags": [],
         "synonyms": [
-            "trüeb"
+            "trüeb. sùnig",
+            "strub",
+            "tempfig",
+            "top",
+            "fiischter"
         ]
     },
     {
@@ -2938,7 +3227,7 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "Lüüsezyba"
+            "Haar"
         ]
     },
     {
@@ -2955,14 +3244,18 @@
         "description": "(Part.): bald, sogleich (Ss1 / wh 60, 153); gly hät er de Seppili gfragt, ab er d Widergebùrt o scho arläbt higi (fa Religion); glyy drùfay bald danach (Ss1); afe glyy endlich (sds 6,28: Pl); as isch ggange, ù de no glyy (Ss1); eppa de glyy (pk); ↑denù.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "denù"
+        ]
     },
     {
         "term": "Gmiinsmaa",
         "description": "(m, -mane): Gemeindevertreter: si isch drùf ù traa gsyy fùr d Ggmiinsmane ga z fraage, gob s era nit weli ùs ùm Liidschte usa hälfe (pb Spät101); ↑Gmiinraat.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Gmiinraat"
+        ]
     },
     {
         "term": "Gnaager",
@@ -2970,7 +3263,7 @@
         "sources": "[fehlt in Ma-Wbb]",
         "tags": [],
         "synonyms": [
-            "Schwytt"
+            "Schwytt. • Ra"
         ]
     },
     {
@@ -2996,7 +3289,13 @@
             "pätschgge",
             "pfilischtere",
             "ryschyggere",
-            "vùrtööre"
+            "vùrtööre. chrättele",
+            "maarfle",
+            "nùùsche",
+            "rieschtere",
+            "rygle. ❷ nie still sein können",
+            "chlüttere",
+            "päärze"
         ]
     },
     {
@@ -3026,7 +3325,10 @@
             "Chaschte",
             "Chischta",
             "Chrùtza",
-            "Topf"
+            "Topf. /",
+            "Chrütz",
+            "Paloota",
+            "schutte"
         ]
     },
     {
@@ -3050,9 +3352,7 @@
         "description": "(m, -e): ❶ Rotz, Nasenschleim (Id); SYN: Schnùdera. ❷ abschätzig für ungezogenen Jungen (Id); vgl. Anhang 1.",
         "sources": "[Id 2,233: 2. nur FR]",
         "tags": [],
-        "synonyms": [
-            "Schnùdera"
-        ]
+        "synonyms": []
     },
     {
         "term": "graase",
@@ -3060,7 +3360,10 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "chrutte"
+            "chrutte",
+            "weiden",
+            "höye",
+            "frässe"
         ]
     },
     {
@@ -3069,7 +3372,11 @@
         "sources": "[hochdt grabbeln 'herumtasten, schnell nach etwas greifen' (urspr. niederdt) ◆ Id 3,778: chrable, grable 'krabbeln' (CH); 'klettern' (nur FR)]",
         "tags": [],
         "synonyms": [
-            "chrable"
+            "chrable. ZSS",
+            "klettern",
+            "schnaagge",
+            "chrable",
+            "tschuurle"
         ]
     },
     {
@@ -3077,7 +3384,9 @@
         "description": "(gg-et): wimmeln, a) krabbeln von kl. Tieren (Ss1 / wh 74); i däne [grùùsse Haselhääg] het es gramuslet ù kräsmelet va grüselige Schnägge (Aeby 22); b) von gr. Menschenmenge (Pl1); hǜbscheli feet is an gramusle [ùf ùm Märit] (ms 60); ↑schnaagge.",
         "sources": "[auch gramusle (Aeby; ms) ◆ zu schwzdt grams(e)le 'wimmeln, kribbeln', ev. unter Einfluss von Muus; dieses wohl zu mhd grimmen (Prät. gram) 'krümmen, sich winden' (Id 2,740) ◆ Id 3,819: Bed.a) nur FR]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "schnaagge"
+        ]
     },
     {
         "term": "gotte·froo",
@@ -3091,21 +3400,27 @@
         "description": "(m, Ggrääbe): Graben (wh 182). ↑Grueba.",
         "sources": "[Dim. Grääbli (wh 71) ◆ zur Lautung s. Anhang 3.7]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Grueba"
+        ]
     },
     {
         "term": "Graasig",
         "description": "(f, -e): Graswuchs, Grasgewinn einer Wiese (pb S-4). ↑Wasùm.",
         "sources": "[Id 2,798]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Wasùm"
+        ]
     },
     {
         "term": "Gramama",
         "description": "(f, -e): ❶ Grossmutter (Fr; sds 4,126: Gu Fr); ❷ Urgrossmutter (Fr1). ↑Äänismueter.",
         "sources": "[frz grand-maman 'Grossmutter']",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Äänismueter"
+        ]
     },
     {
         "term": "Granyùng",
@@ -3128,7 +3443,10 @@
         "description": "(n, kein Pl.): Kies (sds 8,190 / wh 68); ↑ Sand, Stii. / ↑ùbergriene.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Sand",
+            "ùbergriene"
+        ]
     },
     {
         "term": "Grinn",
@@ -3136,7 +3454,12 @@
         "sources": "[auch Gring (Gu Wü2 Üb Fr Ta2) ◆ mhd grint 'Kopf' (derb); zur Lautung s. Anhang 3.11 ◆ Id 2,759]",
         "tags": [],
         "synonyms": [
-            "Chopf"
+            "Chopf. ZSS",
+            "Zyttruussa",
+            "vùrschameniere",
+            "chäre",
+            "muuḷtrùme",
+            "psùffe"
         ]
     },
     {
@@ -3145,7 +3468,7 @@
         "sources": "[bald † ◆ lautl. Variante zu brodle ◆ Id 2,706: nur FR]",
         "tags": [],
         "synonyms": [
-            "mödele1"
+            "mödele1. ZSS"
         ]
     },
     {
@@ -3154,7 +3477,9 @@
         "sources": "[auch groos, gross, groes (wh 192), groess (Stalder OL) ◆ Id 2,803]",
         "tags": [],
         "synonyms": [
-            "gruuss"
+            "gruuss. ANT",
+            "leng",
+            "grooskotzet"
         ]
     },
     {
@@ -3162,14 +3487,18 @@
         "description": "(m, -ä-): Grossvater (Dü1 Üb He2 Gi2 Re2 Si Pl1 / sds 4,125: Fr Ta He Gi); ↑Äänisvatter.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Äänisvatter"
+        ]
     },
     {
         "term": "Grüeni",
         "description": "(f, -e): ❶ Die Grüne, Bauernzeitung: das chämi drvaa, we mù ds Lääbe lang nùme d Frybùrgera lääsi ù di «Grüeni» (ar 15); ↑Zyttùng. ❷ (Grüena, mask.) Einzahlungsschein: im Jenner ùberchämmet Er omi as Mau a «Grüena» (Vaucher 17).",
         "sources": "[der grüne Einzahlungsschein wurde mittlerweile von einem roten abgelöst ◆ fehlt in Ma-Wbb]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Zyttùng"
+        ]
     },
     {
         "term": "Grùmmbiira",
@@ -3183,23 +3512,25 @@
         "description": "(m, unveränd./-e): Pflug mit fünf Schaufeln an einem Balken (Ta1). ↑Fluegg.",
         "sources": "[ev. zu gruppe; Zus'hang unsicher ◆ Einzelbeleg ◆ fehlt in Ma-Wbb]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Fluegg"
+        ]
     },
     {
         "term": "Grǜǜbe·chueche",
         "description": "(m, -üe-): Blechkuchen mit Grieben (Si1). ↑Bacheta.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Bacheta"
+        ]
     },
     {
         "term": "gruuss",
         "description": "(grüüsser, grüüssescht): ❶ gross (Dü1 Wü1 Ta1 Gi1 Re1 Si1 Pl Ss2 / wh 62, 119, 143, 173, 191f); as schwarztschäggets Ggùschti mit era gruussi Trihela het zù de Huustǜǜr yha wele (Aeby 21); as wettiggs gruusses Häpperi welch gr. Erdbeere (wh 72); a gruussi Bira (Si1); SYN: grooss. ❷ schwanger (We1 Ss1; passiv auch Üb1 Fr1 He1 Gi1 Pl1); SYN: schwanger.",
         "sources": "[Bed.1 veraltend; Bed.2 bald † ◆ 2. frz grosse 'schwanger' ◆ Id 2,803]",
         "tags": [],
-        "synonyms": [
-            "grooss"
-        ]
+        "synonyms": []
     },
     {
         "term": "Gryttni",
@@ -3213,21 +3544,30 @@
         "description": "(n, -er/-eni): Geschäft, a) Verkaufsstelle (wh 43); ↑Putigg. b) Handel (wh 43).",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Putigg"
+        ]
     },
     {
         "term": "gschlacht",
         "description": "(-er, -escht): einfach, a) genügsam, nicht wählerisch von Mensch u. Tier (pb S-7); ↑zfrǜde. b) leicht zu bearbeiten, zB Boden (Id); ↑ring.",
         "sources": "[mhd geslaht 'wohlgeartet; fein, gut' ◆ † ◆ Id 9,32: a) Gross-BE; b) BE, FR, GR, TG]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "zfrǜde",
+            "ring"
+        ]
     },
     {
         "term": "Gschmack",
         "description": "(m, -ä-): a) Geruch (Nase) (wh 181); ↑ Ggrùch, Gstùùch. b) Geschmack (Zunge) (wh 181); ↑ Gsee, Gspǜri. / ↑schmecke.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Ggrùch",
+            "Gsee",
+            "schmecke"
+        ]
     },
     {
         "term": "Gschoos",
@@ -3235,7 +3575,9 @@
         "sources": "[1. auch Gschöes (wh), Dim. Gschöösli (Ss2) ◆ mhd gescho\u000f 'geschossene Waffe; Schusswaffe; Stockwerk' ◆ 2. Einzelbeleg ◆ Id 8,1468]",
         "tags": [],
         "synonyms": [
-            "Gschǜtz"
+            "Gschǜtz. ❷ Schössling",
+            "Ggwächs",
+            "Blatta"
         ]
     },
     {
@@ -3243,28 +3585,36 @@
         "description": "(-er, -scht): splitterig, bes. Holz (wh 137). ↑Schǜpfa.",
         "sources": "[zu Schǜpfa ◆ Id 8,1065]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Schǜpfa"
+        ]
     },
     {
         "term": "gschwale",
         "description": "(-et): aufschwellen, aufquellen, zB Holz in Wasser (pb S-1a); ↑gschwùle. • Ra.: z gschwale tue zum Quellen bringen (pb S-1a).",
         "sources": "[eigentl. 'anschwellen machen' zu mhd swëllen 'anschwellen' ◆ Id 9,1813]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "gschwùle"
+        ]
     },
     {
         "term": "Gschyyss",
         "description": "(n, unveränd.): unnötiges Getue, blöde Sache: was isch daas fùrn as Gschyyss (pk); ↑Mǜscht.",
         "sources": "[Id 8,1325/1353: 'unnötiges Getue']",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Mǜscht"
+        ]
     },
     {
         "term": "Gspann",
         "description": "(n, unveränd.): Pferdegespann (allg.); ↑ Farthändler, Ross, Waage, Zùrhändler.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Farthändler"
+        ]
     },
     {
         "term": "gsplaa",
@@ -3272,7 +3622,9 @@
         "sources": "[Konsonanten-Umstellung von *ge-be-schlagen ]",
         "tags": [],
         "synonyms": [
-            "pschlaa"
+            "pschlaa",
+            "Meinung sagen",
+            "schmide"
         ]
     },
     {
@@ -3281,7 +3633,7 @@
         "sources": "[auch Gschpùsi (ms) ◆ zu ital sposa 'Braut'; sposo 'Bräutigam' ◆ Id 10,581]",
         "tags": [],
         "synonyms": [
-            "Hochzytteri"
+            "Hochzytteri. vgl. Anhang 1"
         ]
     },
     {
@@ -3296,7 +3648,9 @@
         "description": "(n, kein Pl.): Gestrüpp (Wü2 He2). ↑Struuch.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Struuch"
+        ]
     },
     {
         "term": "Gstüüd",
@@ -3314,7 +3668,8 @@
         "tags": [],
         "synonyms": [
             "Gsee",
-            "Uusgsee"
+            "Uusgsee. Gstaḷt",
+            "Ggǜggi"
         ]
     },
     {
@@ -3323,7 +3678,13 @@
         "sources": "[wh 90: \"bösser von 96-jähriger Plaffeierin gehört\", Einzelbeleg ◆ Id 2,535]",
         "tags": [],
         "synonyms": [
-            "ring"
+            "ring. ❹ mindestens",
+            "etwas mehr als",
+            "chǜschtig",
+            "chäch",
+            "lùùb",
+            "gglandrig",
+            "Höy"
         ]
     },
     {
@@ -3339,7 +3700,7 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "Laschtigg"
+            "Schuel"
         ]
     },
     {
@@ -3356,14 +3717,18 @@
         "description": "(gg-et): stotternd, zögernd reden (Si1). ↑bradle.",
         "sources": "[die schwach bezeugte Bed. fehlt im Id 2,583; Anschluss an schwzdt gutzle 'stossweise auswerfen' od. schwzdt gutzle 'anhaltend bitten' denkbar ◆ Einzelbeleg]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "bradle"
+        ]
     },
     {
         "term": "Gùùrt",
         "description": "(m, -ǜǜ-): Gurt, Halteband (We2 Pl1 / wh 181); ↑Miederbann. ZSS: Feeschgǜǜrta.",
         "sources": "[auch Gǜǜrta (Pl1)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Miederbann"
+        ]
     },
     {
         "term": "Gydong",
@@ -3377,28 +3742,36 @@
         "description": "(m, kein Pl.): Geiz (wh 105, 185); ↑ Gytznaagḷ, Gytznäpper.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Gytznaagḷ"
+        ]
     },
     {
         "term": "Haag",
         "description": "(m, -ää-): Hecke, Umzäunung aus Büschen (sds 8,208: Gu UL Fr ML Gi Pl / wh 70, 181); ↑Waaḷ1. ZSS: Hasḷ~, Läb~, Tuja~, Zesi~.",
         "sources": "[mhd hac 'Umzäunung, Dornengesträuch' ◆ Id 2,1073]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Waaḷ1"
+        ]
     },
     {
         "term": "hääḷ",
         "description": "(-er, -scht): überzogen, stark bewölkt (Ss1 / wh 49). ↑fiischter.",
         "sources": "[† ◆ zu mhd hëln 'verbergen', hochdt (ver)hehlen ◆ Id 2,1244: hëlw, hääl (BE-OL); vgl. SI-Wb: \"†\"]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "fiischter"
+        ]
     },
     {
         "term": "häärdele",
         "description": "(g-et): ❶ a) nach Erde riechen, schmecken (wh 74); b) herb schmecken vom Wein (Dü1); ▲schmecke. ❷ mit Erde spielen (wh 74); ↑sandele.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "sandele"
+        ]
     },
     {
         "term": "Haarmannli",
@@ -3412,7 +3785,9 @@
         "description": "(n, kein Pl.): Herzklopfen, zB vor Erwartung, Angst, Erregung (allg.); ▲Gspǜri. b) Benommenheit, Herzkrampf: Härzchlopfe, Schwiißusbrǜǜch, Stǜǜrni ù Schwarzchoe vùr den Ùùge (pb Spät126); ↑Stǜǜrni.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Stǜǜrni"
+        ]
     },
     {
         "term": "Häärz·ynfakt",
@@ -3468,7 +3843,10 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "Gùùrgla"
+            "Gùùrgla. ❷ Verengung",
+            "oberer Teil",
+            "zB an Flaschen",
+            "Näcke"
         ]
     },
     {
@@ -3514,7 +3892,9 @@
         "description": "(g-t): hantieren, etwas handhaben (allg.). ↑wärche.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "wärche"
+        ]
     },
     {
         "term": "Häppere·brägḷ",
@@ -3529,7 +3909,7 @@
         "sources": "[auch Häpperehǜutscha (Fr1)]",
         "tags": [],
         "synonyms": [
-            "Gschwöḷti"
+            "Häppera"
         ]
     },
     {
@@ -3539,7 +3919,8 @@
         "tags": [],
         "synonyms": [
             "Häpperebitzli",
-            "Häpperli"
+            "Häpperli",
+            "Häppera"
         ]
     },
     {
@@ -3556,7 +3937,9 @@
         "description": "(Part.): Ausruf des Erstaunens, Erschreckens, Unmuts (Ta2 / wh 154); ↑wooḷmääḷ.",
         "sources": "[auch hergulees (wh)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "wooḷmääḷ"
+        ]
     },
     {
         "term": "härrggott",
@@ -3584,7 +3967,10 @@
             "devaastùùbe",
             "devaatechle",
             "fätzne",
-            "flye"
+            "devaafùtzere",
+            "pächiere",
+            "pfyle",
+            "Blǜnn"
         ]
     },
     {
@@ -3593,7 +3979,8 @@
         "sources": "[Bosshard 1978,210]",
         "tags": [],
         "synonyms": [
-            "Mùmeli"
+            "Mùmeli",
+            "Hasḷtschùggḷ"
         ]
     },
     {
@@ -3601,7 +3988,9 @@
         "description": "(m, -le): Hebel, Griff (wh 139). ↑Grǜff.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Grǜff"
+        ]
     },
     {
         "term": "Hefti",
@@ -3615,7 +4004,9 @@
         "description": "(Part.): Ausruf des Erstaunens, Erschreckens, der Ungeduld: das het as schöes Gfläder ggää, potz Heimatlann (pb S-4); ↑wooḷmääḷ.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "wooḷmääḷ"
+        ]
     },
     {
         "term": "heḷte",
@@ -3653,7 +4044,8 @@
         "sources": "[Id 2,857]",
         "tags": [],
         "synonyms": [
-            "daa"
+            "daa. • Ra",
+            "aḷbeniinisch"
         ]
     },
     {
@@ -3718,7 +4110,9 @@
         "description": "(Part.): von hinten hervor: het dr Roschi Fridù hinderrùcks hinner Bieris Hǜtta vǜra Schneebale gschmiizt (pb Spät108); ↑vǜra.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "vǜra"
+        ]
     },
     {
         "term": "hiraate",
@@ -3734,7 +4128,9 @@
         "description": "(m, -benk/-bänk): Hobelbank (We2); ↑ Bouch, Psǜggesḷ.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Bouch"
+        ]
     },
     {
         "term": "Höcklig",
@@ -3742,7 +4138,8 @@
         "sources": "[† ◆ zu hocke 'sitzen' ◆ Id 2,1127: nur FR; vgl. BE-Wb: Hock, Höckli 'Sitzgelegenheit']",
         "tags": [],
         "synonyms": [
-            "Sitz"
+            "Sitz. U-BEGRIFFE",
+            "Sädḷ"
         ]
     },
     {
@@ -3757,7 +4154,9 @@
         "description": "(m, unveränd.): Bild auf Papier, bes. Heiligenbild (He1). ↑Taafeli.",
         "sources": "[zu heilig ◆ Id 2,1199: CH (FR fehlt)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Taafeli"
+        ]
     },
     {
         "term": "Höḷse",
@@ -3769,7 +4168,9 @@
             "Obenaan",
             "Plafong",
             "Techi",
-            "Tili"
+            "Tili",
+            "Wöḷbi",
+            "Byyschtaḷ"
         ]
     },
     {
@@ -3805,7 +4206,9 @@
         "description": "(f, -e): Hohlweg, hohle Gasse: va z oberscht bys s ùnderscht dǜr di schmaali Noeflehoola (pb Verse45). ↑Hööli.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Hööli"
+        ]
     },
     {
         "term": "Hoorner",
@@ -3836,7 +4239,9 @@
         "description": "(m, unveränd.): Hosenträger (Dü Si1 Ss1); ▲Hose. ↑Miederbann.",
         "sources": "[auch Hoseträäger (Dü)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Miederbann"
+        ]
     },
     {
         "term": "Houf",
@@ -3853,7 +4258,9 @@
         "sources": "[heute meist Höyet ◆ mhd höu-mânet 'Juli', höuwet 'Heuernte'; die Endung beruht ev. auf Vermischung von Maanet und -et, das regelmässig wiederkehrende Bauernarbeiten bezeichnet (s. Sùmmeret ) ◆ Id 2,1821]",
         "tags": [],
         "synonyms": [
-            "Höymaanet"
+            "Höymaanet. ❷ Heuernte",
+            "Jemdet",
+            "Wäḷtschehöyet"
         ]
     },
     {
@@ -3869,7 +4276,7 @@
         "sources": "[auch Höwstùffḷ (sds: We Pl Ss), Höǜstùffù (Ss1; sds: Üb), Höwstoffḷ (sds: Fr Gi), Höystoffḷ (Gi1) ◆ zu ahd stapfol 'Heuschrecke' ◆ 2. Einzelbeleg ◆ Id 10,1411: Stùffḷ (nur FR), sonst Staffel, Straffel ]",
         "tags": [],
         "synonyms": [
-            "Höyggǜmper"
+            "Ggryggi"
         ]
     },
     {
@@ -3900,23 +4307,25 @@
         "description": "(n, -eni): Hustenbonbon (Gu SE). ↑Tokterrùschtig.",
         "sources": "[auch Hueschteguetzli (Fr1; sds: Gu), Hueschteuetzeli (Fr2) ◆ Id 2,554]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Tokterrùschtig"
+        ]
     },
     {
         "term": "hulaanere",
         "description": "(g-et): lärmend, übermütig herumtollen, laut feiern (Gu2 Dü2 Üb1 Fr2 Ta2 Si Pl2); mit de jùnge Flegle va Pùùrschte ghylaaneret (aj Rollimoos86); ↑ rybotte, sawatte1, spöḷke, zylendere. ZSS: ùma~.",
         "sources": "[auch hylaanere (aj) ◆ wohl zum Ruf schwzdt holla; ev. Einfluss von frz houleux 'tumultös' ◆ fehlt so im Id; vgl. BE-Wb; SI-Wb]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "rybotte"
+        ]
     },
     {
         "term": "Hǜmḷs·güegeli",
         "description": "(n, -eni): ❶ Marienkäfer (Gu Üb He Pl2 Ss1; sds 6,227: Gu We); SYN: Härgottsgüegeli. ❷ Glühwürmchen (sds 6,228: Pl); SYN: Glüechäferli.",
         "sources": "[auch Himùsgüegeli (Gu1; sds: Gu) ◆ Id 2,162]",
         "tags": [],
-        "synonyms": [
-            "Härgottsgüegeli"
-        ]
+        "synonyms": []
     },
     {
         "term": "hùnderg",
@@ -3940,7 +4349,8 @@
         "sources": "[auch Honig (neu / Fr2) ◆ zu mhd honec 'Honig' ◆ Id 2,1367]",
         "tags": [],
         "synonyms": [
-            "Rumm1"
+            "Rumm1",
+            "Bieni"
         ]
     },
     {
@@ -3962,7 +4372,12 @@
         "description": "(n, -eni/-ini): ❶ kl. Holzrohr od. Horn im Wurstdarm, damit man Fleisch besser einfüllen kann (wh 56); ↑Röörli. / ↑metzgge. ❷ kl. Melkfett-Gefäss am Melkstuhl (Dü1 Pl1 / wh 56); ▲Gfääs. ↑Stifass. ❸ Drahtgitter mit Holzrahmen zum Dörren (Üb1); ↑döre.",
         "sources": "[auch Hǜrli (wh) ◆ 1. †, 2. bald ◆ zu Hörnli 'Hörnchen', über südl. schwzdt Höreli ◆ Id 2,1617]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Röörli",
+            "metzgge",
+            "Stifass",
+            "döre"
+        ]
     },
     {
         "term": "huschte",
@@ -3970,7 +4385,10 @@
         "sources": "[auch huschtere (vs) ◆ Id 2,1765]",
         "tags": [],
         "synonyms": [
-            "fisle"
+            "fisle",
+            "zu schnell",
+            "schǜble",
+            "chare"
         ]
     },
     {
@@ -3992,7 +4410,10 @@
         "description": "(g-et): häuten: nam Sùnebrann han mi ghuttet as wyn a Schlanga (Fr2). ↑usshüttle. / ↑Hutteta.",
         "sources": "[Id 2,1777 nur: hütte 'Haut wechseln']",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "usshüttle",
+            "Hutteta"
+        ]
     },
     {
         "term": "hüüe",
@@ -4005,7 +4426,9 @@
             "hytzgge",
             "rǜble",
             "schǜble",
-            "trǜbùliere"
+            "dä hets usa ghüüe",
+            "aazǜnte",
+            "springe"
         ]
     },
     {
@@ -4014,7 +4437,9 @@
         "sources": "[auch hùùpe (ms) ◆ lautmalend, wie heepe, hoope, huupe ◆ Id 2,1489: heepe, hoope, huppe, hüüpe 'rufen']",
         "tags": [],
         "synonyms": [
-            "brüele"
+            "brüele. ZSS",
+            "ggygge",
+            "singe"
         ]
     },
     {
@@ -4063,7 +4488,9 @@
         "description": "(f, -e): Eiche (Ta1 We1 / wh 189); ganzi Zylete va Iiche han i gsee (pb Isi8); mit Pänggle va den Iiche (ms 56); ▲Bùùm. ↑Iichla. ZSS: Maarch~.",
         "sources": "[auch Iicha (wh)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Iichla"
+        ]
     },
     {
         "term": "iigelig",
@@ -4072,7 +4499,8 @@
         "tags": [],
         "synonyms": [
             "delykaat",
-            "dyfyssyyl"
+            "dyfyssyyl. ANT",
+            "gschnǜǜgget"
         ]
     },
     {
@@ -4088,7 +4516,10 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "isi"
+            "isi. ❷ ihr",
+            "betont",
+            "Dat. Sg. des Personalpronomens",
+            "sia"
         ]
     },
     {
@@ -4096,14 +4527,20 @@
         "description": "(Pron.; iina, iini; Dat.: iim, iiri): eins (allg. / wh 117, 166ff, 193); iina ùn a Haḷba eineinhalb (wh 195); er ruft eena va de Chnächte (Stalder 1819: UL); er hät de eem va de Chnächte gschruo (Stalder: OL); ↑Zaaḷ. • Raa.: ii Taag einmal, eines Tages: Angschters Wuli het mers ii Tag verzellt (pm 35); ↑Taag. • iis Jaar in einem unbestimmten Jahr (pb S-1a); ↑Jaar.",
         "sources": "[auch eis (Gu)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Zaaḷ",
+            "Taag",
+            "Jaar"
+        ]
     },
     {
         "term": "iitrig",
         "description": "(-er, -scht): eiternd, eiterig: di Angscht het a mù gfrässe, wyn a groessi iitergi Wùna (pb Isi35); ↑ giechtig, gstrupiert.",
         "sources": "[in flekt. Form iitrigi neben iitergi (pb)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "giechtig"
+        ]
     },
     {
         "term": "in",
@@ -4124,7 +4561,9 @@
         "description": "(Part.): jetzt (wh 68, 132, 159); itz isch er schommi daa (wh 132); jitz chämet doch ggschwǜn yha (wh 37); Mama, isch jitz d Chatz nümme myni? (fa Chatz); itz no (Ss1). • Ra.: jitz isch de guet das Mass voll (wh 132); ↑Höy (gnue aha).",
         "sources": "[auch itz (wh), jitz (wh), jitze (wh) ◆ zu i- reduziert, bes. wenn unbetont]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Höy"
+        ]
     },
     {
         "term": "Jaarzyt",
@@ -4138,7 +4577,9 @@
         "description": "(m, -ä-): Jass, Schweizer Kartenspiel: ds Manevouch pùschlet si fǜr na Jass z chlopfe (pm 25); ▲Gginggeli. U-BEGRIFFE: Obenay, Pieter, Pùtz, Ramse, Schieber, Tarock, Ùnewùy, etc. ↑ Karten: Ass2, Chǜngg, Damm, Puur, Näḷ, Zäächni. Farben: Chrütz, Egge, Häärz, Schufle. Spiel-Ausdrücke: Blǜnn, Bock, Brättli, Chaarta, Cheer, Chritz, Drüblatt, Fääger, Gäbeli, Häppera, Jassriis, Leij, Matsch1, Riis2, Schann, Schinte, Stock, Stöck, Stùch, Taafeli, Tappi, Trùmpf, Ùnderzùùg, Wyys. Spieler-Sprüche: Bättḷ, Brägḷ, Choder, Chöörbli, Fröläyn, Fǜdle, Mǜscht, phaa, Pǜppi, Schäärm, Schryyber, Schyttstock, Toppḷmoord, Tǜsch, Vogḷ. ZSS: Gguafföör~, Ouche~.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Karten"
+        ]
     },
     {
         "term": "jeere~",
@@ -4152,21 +4593,27 @@
         "description": "(f, -e): ärmelloser, schwarzer Frauenrock der Land- u. Kränzlitracht (wh 89); hübscher, as üse altehrwürdegi dütsche Buretracht, as groß Tritsche, Lible u d'Jeppa (Sense 1863); ▲Tracht. ↑Pantḷ.",
         "sources": "[auch Ipa (Id) ◆ aufgrund der Lautung wohl eng zu pat dzepa 'Weste der Sennentracht' (Currat); mit diesem zu den vielen Kleidungsbezeichnungen, die von arabisch djubba 'langes Unterkleid' stammen; vgl. Schüppung, Tschoope ◆ Id 3,53: Ipa (nur FR, Schwb.)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Pantḷ"
+        ]
     },
     {
         "term": "Jieps·ei",
         "description": "(n, -eier): Gipsei, Lege-Ei (Üb1). ↑Jieps.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Jieps"
+        ]
     },
     {
         "term": "joggle",
         "description": "(gg-et): rumhängen (He1); ↑zylendere. ZSS: ùmenanni~.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "zylendere"
+        ]
     },
     {
         "term": "Josùyter",
@@ -4180,7 +4627,9 @@
         "description": "(jǜnger, jǜngscht): jung (allg.); der Jüngsta underne seit zum Atto (Stalder 1819: UL); der Jöngera derva seet zom Att (Stalder 1819: OL); ANT: aḷt. ↑ chindlich, ùnerfaare.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "chindlich"
+        ]
     },
     {
         "term": "Jutz",
@@ -4203,7 +4652,9 @@
         "description": "(Part.): heimlich, im Geheimen (Gu1 / wh 157); [ds Eisi] het drùm kalterwys as Chrüegli volls Nydla [i d Bluetwùùrscht] taa (pm 30); ↑ ghiim, gmödelet, hinderdǜǜr, vùrschliikt.",
         "sources": "[zu kaḷte ]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "ghiim"
+        ]
     },
     {
         "term": "kanet",
@@ -4213,7 +4664,8 @@
         "synonyms": [
             "grääch",
             "paraat",
-            "zwääg"
+            "kane",
+            "Ggriis"
         ]
     },
     {
@@ -4221,14 +4673,18 @@
         "description": "(f, -e): Schweinsbohne (humor. / Wü1). ↑Schwyneboona.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Schwyneboona"
+        ]
     },
     {
         "term": "Karfrytig",
         "description": "(m, -e): Karfreitag: Stiinen uuflääsen am Karfryttig fùr Puess z tue (pb S-8); ▲Fyrtig. ↑Ooschtere.",
         "sources": "[in Zus'setzungen auch Hofrytig 'hoher Freitag, Karfreitag']",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Ooschtere"
+        ]
     },
     {
         "term": "Kasäärna",
@@ -4263,14 +4719,19 @@
         "description": "(n/m unveränd.): Kummet (Üb1 Ta1 He1 Ss1; sds 8,116 / wh 51, 129); ↑ Häḷftera, Häḷsig, Schüüchläder, Zùùm. ZSS: Chue~. • Ra.: i ds Komet lige / ~ staa eifrig arbeiten, schnell machen: d Frouw sygi i ds Kommet [sic!] gstane as wyn a Miischter, hiigi dinen ù dùsse zù alùm ggschouwet (pb Isi42); ↑fisle.",
         "sources": "[auch Chomett (sds: Gu Üb Ta We) ◆ mhd komet 'Kummet'; aus dem Slavischen, wie viele Ausdrücke aus dem Fuhrwesen (Id; Kluge) ◆ Id 3,287; sds: in FR mask.!]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Häḷftera",
+            "fisle"
+        ]
     },
     {
         "term": "Komposcht·chesseli",
         "description": "(n, -eni): kl. Kübel für Kompost (He2). ↑Kǜder.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Kǜder"
+        ]
     },
     {
         "term": "Korperaaḷ",
@@ -4310,7 +4771,10 @@
         "sources": "[zu chutte 'stürmen' (Id 3,570) ◆ fehlt so in Ma-Wbb]",
         "tags": [],
         "synonyms": [
-            "Chutt"
+            "Chutt. ❷ Reiberei",
+            "4); as schuderhafts Kutt het is dù ggää",
+            "Chutt",
+            "chäre"
         ]
     },
     {
@@ -4325,7 +4789,9 @@
         "description": "(n, kein Pl.): Lab (Üb2 Dü1 Si Ss1). ↑Chaslùp.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Chaslùp"
+        ]
     },
     {
         "term": "Lääger",
@@ -4334,7 +4800,12 @@
         "tags": [],
         "synonyms": [
             "Ggliger",
-            "Stroubett"
+            "Stroubett. Stalig",
+            "Unterschlupf",
+            "Unterkunft v. kl. Tieren",
+            "Fettwiese",
+            "Staḷ",
+            "Färich"
         ]
     },
     {
@@ -4348,7 +4819,8 @@
             "häschere",
             "poleete",
             "täle",
-            "tüüfle"
+            "tüüfle. U-BEGRIFFE",
+            "kye"
         ]
     },
     {
@@ -4380,7 +4852,9 @@
         "sources": "[auch lamaaschelig (Gu2) ◆ aus *lahm-arsch-ig ◆ Id 1,467]",
         "tags": [],
         "synonyms": [
-            "laam"
+            "laam. ANT",
+            "dǜri",
+            "lamaaschele"
         ]
     },
     {
@@ -4405,7 +4879,7 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "Mäneli"
+            "Mäneli. ZSS"
         ]
     },
     {
@@ -4438,7 +4912,9 @@
         "description": "(f, -ene): Länge, a) räuml., zB Distanz, Körpergrösse (wh 75); ▲Gröössi. b) zeitl.: dasch a Lengi ggange (Gi1); ↑Zytt. ZSS: Hùnds~, Moordio~, Schyss~, Tüüfḷs~, Wäḷts~.",
         "sources": "[Id 3,1337]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Zytt"
+        ]
     },
     {
         "term": "Letschta",
@@ -4446,7 +4922,8 @@
         "sources": "[auch Löschta (Üb Dü Ta We1 Gi Si2 / wh) ◆ Id 3,1467]",
         "tags": [],
         "synonyms": [
-            "Näschegg"
+            "Näschegg",
+            "Jass"
         ]
     },
     {
@@ -4455,7 +4932,7 @@
         "sources": "[Id 12,861: 'Feiertag zu Ehren Marias' (in anderen Gegen-den auch Mariä Lichtmess, Mariä Unbefleckte Empfängnis u. Mariä Geburt)]",
         "tags": [],
         "synonyms": [
-            "Frowetaag"
+            "Frowetaag. • Ra"
         ]
     },
     {
@@ -4463,7 +4940,9 @@
         "description": "(n, kein Pl.): Leid, Trauer. ▲Gspǜri. bes. in • Raa.: Liid traage Trauer zeigen, Trauerkleidung tragen (He1); är het fùr mù Liid traage, wy fùr dr lybhaftig Vater (pb Isi72) • im Liid syy trauern (pb S-8) • z Liid wärche jmdm. etwas antun, zu Leide tun: är het niemer öpis z Liid gwärhet (pm 96); ↑vùrschameniere.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "vùrschameniere"
+        ]
     },
     {
         "term": "Liitig",
@@ -4478,7 +4957,7 @@
         "sources": "[auch Lynntuech (Gu1 Üb2 Fr2 He1 Gi1 Si Pl1)]",
         "tags": [],
         "synonyms": [
-            "Lylache"
+            "Lylache. ZSS"
         ]
     },
     {
@@ -4486,7 +4965,9 @@
         "description": "(gg-et): stricken (allg.); ma setti fǜr settig Tage [= Kilbi] a glismeta Buuch ha (pm 25f); ▲wärche. ↑heeggle.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "heeggle"
+        ]
     },
     {
         "term": "Loch·saagli",
@@ -4501,7 +4982,8 @@
         "sources": "[ahd lun, f 'Riegel, Achsnagel'; mask. nach Nagel ◆ Id 3,1296: Loon, Lonn (nur FR)]",
         "tags": [],
         "synonyms": [
-            "Splinte"
+            "Splinte. Püneesa",
+            "Naagḷ"
         ]
     },
     {
@@ -4532,7 +5014,9 @@
         "description": "(gg-et): lüften, Frischluft hineinlassen (wh 55, 210). ↑tuuffe.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "tuuffe"
+        ]
     },
     {
         "term": "Lùli·chruegg",
@@ -4556,7 +5040,7 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "gglandrig"
+            "gglandrig. • Raa"
         ]
     },
     {
@@ -4564,7 +5048,10 @@
         "description": "(gg-et): läutern, filtern, sieben, zB bei Schnapsherstellung zweites Mal kochen (Wü1 / Haas: Pl); ↑ choche, richte. / ↑Foleschǜǜbli.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "choche",
+            "Foleschǜǜbli"
+        ]
     },
     {
         "term": "Lùùb·bett",
@@ -4578,14 +5065,19 @@
         "description": "(m, kein Pl.): Lauch (allg.; sds 6,184); ▲Gmües. ↑Scharlotta. ZSS: Bäär~, Chnob~, Schnid~.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Scharlotta"
+        ]
     },
     {
         "term": "lǜǜge",
         "description": "(lǜggt/lǜǜgt, ggloge): lügen (wh 67, 103, 208); lǜǜg nit (wh 29); ↑ aagää, lùggne, Näbḷ (im ~ staa), pratike. / ↑ gmödelet, Lùgi. • Ra.: i ha gstole, i ha ggloge, i ha ds Ani am Trǜtschli zoge Beichtspruch (pb S-C).",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "aagää",
+            "gmödelet"
+        ]
     },
     {
         "term": "Luuser·streeḷ",
@@ -4619,7 +5111,8 @@
         "tags": [],
         "synonyms": [
             "glyych",
-            "haarglyych"
+            "haarglyych. ANT",
+            "angfeertig"
         ]
     },
     {
@@ -4628,7 +5121,9 @@
         "sources": "[auch lyysli (Pl1)]",
         "tags": [],
         "synonyms": [
-            "hǜbscheli"
+            "hǜbscheli. ❷ sanft",
+            "sachte",
+            "langsam"
         ]
     },
     {
@@ -4645,7 +5140,9 @@
         "description": "(m, -ǜǜ-): Mehlbeerbaum, Rosengewächs mit roten Früchten (Thürler); ▲Struuch. ↑Määḷböri.",
         "sources": "[BzH 1933,38]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Määḷböri"
+        ]
     },
     {
         "term": "Määḷ·tou",
@@ -4671,7 +5168,7 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "Maarch2"
+            "Maarch2. ZSS"
         ]
     },
     {
@@ -4679,14 +5176,19 @@
         "description": "(n, -eni/ als Massangabe unveränd.): ❶ Hohlmass vor 1877, bes für Getreide, Früchte, ca. 15-20 Liter (Gu1; sds 7,58 / wh 100); ▲Gfääs. ↑ Määsbächer, Määschessḷ, Mǜtt. ZSS: Lytter~. ❷ Mass, a) best. abgewogene Menge, Massgefühl (Haas: Pl); dä het ging as guets Määs ghääbe etwas dazugeben (Re2); dä het a kis mittlersch Määs unmässig, extrem (Ta1); ▲Gspǜri. ↑ Schriiti, Spriiti. ZSS: Ùùge~, Wiichḷ~. b) Körpermass (Re1 Si1); was hiit er fùr Määs? (Re1).",
         "sources": "[auch Määsli (Si1) ◆ Id 4,450]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Määsbächer",
+            "Schriiti"
+        ]
     },
     {
         "term": "Maa·wachsi",
         "description": "(f, -ene): Zunahme des Monds (Gi1). ↑Maa2.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Maa2"
+        ]
     },
     {
         "term": "Mageroene",
@@ -4700,23 +5202,25 @@
         "description": "(f, -e): ❶ Melde, weisser Gänsefuss (pb S-B / Thürler); ↑ Ggjätt. ❷ holunderartiger Strauch: eener hii mer Mäubela ggrǜǜkt (Fr1); • Ra.: gäḷbi Mäḷbela Unkraut Ackersenf (Thürler).",
         "sources": "[auch Mäḷbela (Fr1 / pb; Thürler) ◆ mhd melde 'Melde'; wegen der weiss bestäubten Blätter besteht ev. ein Zus'hang mit Mehl (Kluge); zu -ela s. Spinela1; zu -b- s. Anhang 3. 14 ◆ Id 4,222: nur FR; BzH 1932,88 u. 1933,31]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Ggjätt"
+        ]
     },
     {
         "term": "Mäḷch·maschyna",
         "description": "(f, -e): Melkmaschine (allg.). ↑Mäḷchtera.",
         "sources": "[auch Mäḷchmaschina (Pl1)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Mäḷchtera"
+        ]
     },
     {
         "term": "Mamela",
         "description": "(f, -e): ❶ Mutter (derb / Ta1 He1 Gi Si1 Pl1 Ss1); SYN: Muetti. ❷ Milch (Kinder / Wü1 Gi2).",
         "sources": "[auch Mamala (Üb1 Si1); Mämala (Gi2 Ss1), Mäma (Gi2), Dim. Mämeli ◆ Id 4,225: Mämmeli ]",
         "tags": [],
-        "synonyms": [
-            "Muetti"
-        ]
+        "synonyms": []
     },
     {
         "term": "Mandaryna",
@@ -4730,7 +5234,9 @@
         "description": "(f, -e): Manier, Art: das ich a ki Manier, gälet (pk). ↑Gattig.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Gattig"
+        ]
     },
     {
         "term": "mänte",
@@ -4753,14 +5259,18 @@
         "description": "(m, -e): Martinstag, 11.11.: z Martistaag (wh 134); fäär am Maartistaag hii beid das asoe apggredt (ar 24). ↑Chǜḷbi.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Chǜḷbi"
+        ]
     },
     {
         "term": "Maschtig",
         "description": "(f, -e): Mast, Fütterung: bi där Maschtig [isch] dr alt Schuelmiischter bald iinisch wy ùs de Chliider kyyt (ar 108); ↑Spyys.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Spyys"
+        ]
     },
     {
         "term": "Mässereta",
@@ -4777,7 +5287,10 @@
         "sources": "[Dim. Mattli, Matteli (wh) ◆ Id 4,548]",
         "tags": [],
         "synonyms": [
-            "Lääger"
+            "Lääger. Färich",
+            "Guet",
+            "Voorschiss. ZSS",
+            "Chrutt"
         ]
     },
     {
@@ -4785,14 +5298,18 @@
         "description": "(n, -eni): Bremsklotz (Ta1). ↑Mechanigg.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Mechanigg"
+        ]
     },
     {
         "term": "Meej·tröscher",
         "description": "(m, unveränd.): Mähdrescher (allg.); dr ander Sùmmer wott er de afen o ggùgge fùr de Meeitröscher z ùberchoe (pb Isi20); ↑Lyöös.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Lyöös"
+        ]
     },
     {
         "term": "Meertrübeli",
@@ -4833,7 +5350,8 @@
         "tags": [],
         "synonyms": [
             "Massa",
-            "Ggwantùm"
+            "Ggwantùm",
+            "määrterlich"
         ]
     },
     {
@@ -4849,7 +5367,8 @@
         "sources": "[auch märssi (wh: \"älter\") ◆ frz merci 'danke']",
         "tags": [],
         "synonyms": [
-            "danke"
+            "vùrgäḷte",
+            "douche"
         ]
     },
     {
@@ -4875,9 +5394,7 @@
         "description": "(m, -e): ❶ Einschnitt, Einschlag im Holz/ Baum (Id: BE-OL); SYN: Hick. ❷ Schärfe der Sense (Dü1); SYN: Tangḷ.",
         "sources": "[mhd mei\u000f 'Einschnitt' ◆ Id 4,465; Skizze im SI-Wb]",
         "tags": [],
-        "synonyms": [
-            "Hick"
-        ]
+        "synonyms": []
     },
     {
         "term": "Militäär",
@@ -4885,7 +5402,7 @@
         "sources": "[auch Mylidäär (Fr1)]",
         "tags": [],
         "synonyms": [
-            "Dienscht"
+            "Landweer"
         ]
     },
     {
@@ -4910,7 +5427,8 @@
         "sources": "[auch modle (Wü1 Fr2) ◆ mhd modelen 'Form geben' ◆ Id 4,86]",
         "tags": [],
         "synonyms": [
-            "föörme"
+            "verabreden",
+            "bache"
         ]
     },
     {
@@ -4925,14 +5443,18 @@
         "description": "(Part.): nur in • Raa.: z moonerisch, z moondrisch tags darauf, am folgenden Tag (allg1 SE2 / wh 119, 164); z mornisch isch Miggel nos mal i ds Dorf ù het de Räschte kùùft (pm 80); öser Maritlüt he z'Mornist a schwere Kopf (FZ 17.11.1865); ↑ hütt, moor. • z moonerisch na geschter tags drauf, bes. nach einem Fest, Rausch: z moonerisch na geschter macht mù as Ggǜggi (Ta1).",
         "sources": "[auch z moenerisch (wh), z moonerischt (Ta1 He1 We2), z moenerischt (wh), z moonderisch (Fr1 Re2 Pl1), z moornerisch (Dü2), z moorndrischt (sds 6,21), z mornisch (pm; FZ), z monerisch (ms 20) ◆ aus *morndrigst, das eine Erweiterung zu schwzdt morn 'morgen' ist, ev. in Anlehnung an gestrig; mit geschwundenem g, wobei auch weitere Konsonanten wegfallen können; immer mit z 'zu' verwendet ◆ Id 4,420: als Adv. nur BE, FR, SO]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "hütt"
+        ]
     },
     {
         "term": "Moorgerock",
         "description": "(m, -ö-): Morgenrock. ↑Mantḷ.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Mantḷ"
+        ]
     },
     {
         "term": "Moosbode",
@@ -4947,7 +5469,10 @@
         "sources": "[Id 4,541]",
         "tags": [],
         "synonyms": [
-            "Saft"
+            "Saft. Öpfḷ. ZSS",
+            "Öpfḷ",
+            "Agress",
+            "Betrooḷ"
         ]
     },
     {
@@ -4955,14 +5480,18 @@
         "description": "(m, -eni): nur in • Ra.: a Mouggeri mache unzufriedener Gesichtsausdruck (We1); da het er a Moùtera gmacht wyn as Fueder Hùdle (ar 70); ↑Potta.",
         "sources": "[verwandt mit engl mug 'Nebel, Dunst' (Id 4,105) ◆ die beiden Formen gehören wohl zusammen, wobei Roggos wohl indiv. ist ◆ Id 4,121: Mauggere, f ]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Potta"
+        ]
     },
     {
         "term": "Mudli",
         "description": "(n, -eni): ❶ ungemodeltes, undefinierbares Ding, zB Klumpfuss (Ta1); ↑Sach. ❷ mürrische, aber auch gutmütige Person (Pl1 Ss1); i bǜ doch as Mudli (Pl1); vgl. Anhang 1.",
         "sources": "[zu Mudḷ ]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Sach"
+        ]
     },
     {
         "term": "müesam",
@@ -4970,7 +5499,8 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "gnietig"
+            "gnietig. • Ra",
+            "trùntschle"
         ]
     },
     {
@@ -4978,7 +5508,9 @@
         "description": "(n, -eni): goldgelbe Frühlings-Schlüsselblume (sds 6,121: Pl); ↑Schnùderhengeli.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Schnùderhengeli"
+        ]
     },
     {
         "term": "Mùfti",
@@ -5054,7 +5586,8 @@
         "synonyms": [
             "Möörser",
             "Stùnggḷ",
-            "Stöpsḷ"
+            "Stöpsḷ",
+            "Poppḷ"
         ]
     },
     {
@@ -5091,7 +5624,8 @@
         "sources": "[Id 4,573]",
         "tags": [],
         "synonyms": [
-            "rǜǜke"
+            "rǜǜke",
+            "Mùtthuuffe"
         ]
     },
     {
@@ -5148,8 +5682,7 @@
         "sources": "[Id 4,315]",
         "tags": [],
         "synonyms": [
-            "Chätzli",
-            "Mynela"
+            "Chätzli"
         ]
     },
     {
@@ -5165,7 +5698,8 @@
         "sources": "[Wort u. Ding prakt. † ◆ pat mitta, Pl. mitte 'Handschuh' (Bridel), frz u. pat mitton 'Pulswärmer' (Brodard) ◆ Id 4,565: BE, Murten; Stucki 1917,139]",
         "tags": [],
         "synonyms": [
-            "Stöössli"
+            "Stöössli",
+            "Ggatzemandli"
         ]
     },
     {
@@ -5173,7 +5707,9 @@
         "description": "(f, -e): Nadel, Näh-, Tannnadel (allg.); as Riis Naadle zusammengehörendes Paar (Üb1); ↑ Aalessa, Ggùfa. ZSS: Chriis~, Lismer~, Neej~.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Aalessa"
+        ]
     },
     {
         "term": "naamache",
@@ -5203,7 +5739,9 @@
         "description": "(m, -le): Nabel (wh 104); de Nabù het mù uufgheicht, ma brucht ne speeter fǜr Nagle z salbe (pm 29); ↑Buuch.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Buuch"
+        ]
     },
     {
         "term": "Nachtfaḷter",
@@ -5219,14 +5757,18 @@
         "description": "(n, -eni): Nachttischchen (allg.); ▲Möbḷ. ↑Siikpǜfettli.",
         "sources": "[auch Nachttischli (Gu)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Siikpǜfettli"
+        ]
     },
     {
         "term": "Näḷ",
         "description": "(n, Näleni/unveränd.): Nell, Trumpf Neun beim Jass (wh 47). ↑Jass.",
         "sources": "[auch Näli, n (wh), Neḷ (wh)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Jass"
+        ]
     },
     {
         "term": "nar",
@@ -5284,7 +5826,9 @@
         "description": "(Part.): abwärts, hinunter (wh 22, 28, 198). ↑dǜrab. • Ra.: bi nitsigùm Maa bei abnehmendem Mond (Ta1).",
         "sources": "[aus *nid-sich ◆ Id 7,172]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "dǜrab"
+        ]
     },
     {
         "term": "nooche",
@@ -5298,7 +5842,10 @@
         "description": "(g-et): ❶ überreden, anhaltend bitten, nötigen (allg1 / wh 210); ggnöetet hep mi niemer, wele zwingen o nit (pb Spät139); zùm Tokter giit äär nùme, ass si entlich uuffhöere nöeten ù stǜǜrme (pb Isi11); ↑aaranze. ❷ a) (refl.) sich zwingen, machen müssen (Dü1 / He 61); b) mühsam an etwas erinnern (Pl1 / wh 61); we miersch vùrgässe hii, so hiin is di Groesse mengisch gnue dra gnöetet (pb Verse20); ❸ klagen, jammern, Not haben (Fr1 Re1); ↑päärze.",
         "sources": "[auch nöete pb), la nööte (Dü1 Wü1 We1 Pl1 Ss1) ◆ 1. veraltet; wh: \"2. †\" ◆ mhd noeten, nôten '(zum Essen) nötigen' ◆ Id 4,864: nur Bed.1]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "aaranze",
+            "päärze"
+        ]
     },
     {
         "term": "nöwis",
@@ -5306,7 +5853,7 @@
         "sources": "[auch newis (wh), nöis (Üb1), a newes (FZ) ◆ veraltend ◆ mhd nei\u000fwa\u000f 'irgendwas'; aus (ich) enwei\u000f wa\u000f '(ich) weiss nicht was' ◆ Id 4,807]",
         "tags": [],
         "synonyms": [
-            "eppis"
+            "eppis. vgl. Anhang 2"
         ]
     },
     {
@@ -5321,16 +5868,16 @@
         "description": "(Pron.): null (allg.). ↑Zaaḷ.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Zaaḷ"
+        ]
     },
     {
         "term": "Nùneli",
         "description": "(n, -eni): ❶ Geifertuch der Kleinkinder (Ta2); SYN: Sǜǜferlätsch. ❷ Bett (Kinder / pb S-A); SYN: Bett.",
         "sources": "",
         "tags": [],
-        "synonyms": [
-            "Sǜǜferlätsch"
-        ]
+        "synonyms": []
     },
     {
         "term": "Nǜschḷ",
@@ -5338,7 +5885,10 @@
         "sources": "[auch Nǜschi (Pl1) ◆ mhd nüschel 'Spange, Schnalle'; zu mlat nuscula 'Spange' ◆ Id 4,835: nur FR, Gugg., Schwb., Simm.]",
         "tags": [],
         "synonyms": [
-            "Schuebennli"
+            "Schuebennli. Fyssela",
+            "Lätsch. ZSS",
+            "um den Bauch gewickeltes Band zur Miederschnürung der Kränzlitracht. ▲Tracht. SYN",
+            "Bennli"
         ]
     },
     {
@@ -5347,7 +5897,8 @@
         "sources": "[auch nitmee (sds: Pl), nütme (Bertschy) ◆ Id 4,753]",
         "tags": [],
         "synonyms": [
-            "nüpme"
+            "nüpme",
+            "nichts mehr"
         ]
     },
     {
@@ -5356,7 +5907,9 @@
         "sources": "[ält. hochdt nuseln, näseln 'durch die Nase sprechen'; übertr. 'herumschnüffeln' (dwb) ◆ Id 4,833]",
         "tags": [],
         "synonyms": [
-            "nüele"
+            "nüele. ZSS",
+            "in den Kleidern herumwühlen",
+            "gniischte"
         ]
     },
     {
@@ -5365,7 +5918,8 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "tschuppet"
+            "tschuppet",
+            "wertlos"
         ]
     },
     {
@@ -5382,7 +5936,9 @@
         "description": "(-gchuttet): herunterrasen, -rennen, -rutschen, zB skifahren (Ss2); ↑ schyyne2, zybe.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "schyyne2"
+        ]
     },
     {
         "term": "Oberants·ma",
@@ -5399,7 +5955,8 @@
         "synonyms": [
             "obefǜǜr",
             "obenyy",
-            "obezùy"
+            "obezùy. ober",
+            "ob"
         ]
     },
     {
@@ -5407,7 +5964,9 @@
         "description": "(n, -hüüser): a) Backhaus beim Hof (allg.); ↑bache. b) (Dim.) freistehender Backofen: das aarmseelige, vùrachtete Ofehüüsi, wa zùr alte Kuur köert (pb Spät84).",
         "sources": "[Dim. Ofehüüsi (pb)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "bache"
+        ]
     },
     {
         "term": "oh",
@@ -5421,7 +5980,9 @@
         "description": "(Pl.): Eltern (sds 4,147). ↑ Att, Muetti.",
         "sources": "[auch Eḷtere (sds: Gi)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Att"
+        ]
     },
     {
         "term": "ööch",
@@ -5437,7 +5998,11 @@
         "tags": [],
         "synonyms": [
             "Blachta",
-            "Chabisblatt"
+            "Chabisblatt. TEILE",
+            "lose",
+            "chǜschele",
+            "ùnerfaare",
+            "Saassa"
         ]
     },
     {
@@ -5445,7 +6010,9 @@
         "description": "(n, -eni): Ohrring, Ohrenschmuck (He1 Pl2). ▲Schmùck. ↑Plemper.",
         "sources": "[Id 5,102: nur BE]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Plemper"
+        ]
     },
     {
         "term": "öörpe",
@@ -5459,7 +6026,9 @@
         "description": "(m, -e): Ostermontag. ▲Fyrtig. ↑Ooschtere.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Ooschtere"
+        ]
     },
     {
         "term": "Öpfḷ·chnùtteli",
@@ -5476,7 +6045,7 @@
         "synonyms": [
             "Öpfḷbrägḷ",
             "Öpfḷmues",
-            "Öpfḷsäder"
+            "Mues"
         ]
     },
     {
@@ -5508,7 +6077,11 @@
         "sources": "[zu bää, päägg, die lautmalend sind; vgl. Pääggḷ ◆ Id 4, 1077]",
         "tags": [],
         "synonyms": [
-            "plääre"
+            "plääre",
+            "laut weinen",
+            "gryyne",
+            "ggygge",
+            "brüele"
         ]
     },
     {
@@ -5524,7 +6097,20 @@
             "forssiere",
             "fuuschte",
             "mǜǜrde",
-            "poorze"
+            "byfere",
+            "chrampfe",
+            "chrǜpple",
+            "drischǜcke",
+            "gniischte",
+            "gnue",
+            "haarze",
+            "lyde",
+            "nöörggele",
+            "vùrmǜǜrde. /",
+            "arhùdle",
+            "vùrchnoorzet",
+            "jousse",
+            "muule"
         ]
     },
     {
@@ -5532,7 +6118,9 @@
         "description": "(n, -eni): Paket (allg. / wh 22); ↑ Kylù, Poscht.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Kylù"
+        ]
     },
     {
         "term": "Paggeli·chräämer",
@@ -5564,7 +6152,9 @@
         "description": "(m, -e): Schmetterling (sds 6,237: Fr). ↑Fyfaḷtera.",
         "sources": "[frz papillon 'Schmetterling' ◆ Id 4,184]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Fyfaḷtera"
+        ]
     },
     {
         "term": "Parysett",
@@ -5580,7 +6170,9 @@
         "description": "(n, unveränd.): Maschine, mit der man Kartoffeln zu Brei zerdrückt (Ta1). ↑Poppḷ.",
         "sources": "[urspr. Markenname zu frz passe-vite 'schnell durchtreiben']",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Poppḷ"
+        ]
     },
     {
         "term": "Pavi",
@@ -5591,7 +6183,9 @@
             "Aaschtatt",
             "Pafig",
             "Psetzi",
-            "Psetzibode"
+            "Psetzibode. Hoschtett",
+            "Bǜfig",
+            "Pawöör"
         ]
     },
     {
@@ -5615,7 +6209,9 @@
         "description": "(m, kein Pl.): gebräuchl. Pestilenzwurz: am Wääg het [eig.: hii] ds Habichtschrutt, de Peschtwùrz ù d Waalvieli blüet (pm 109); ↑Esḷchrutt.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Esḷchrutt"
+        ]
     },
     {
         "term": "Pfäffermǜnz",
@@ -5645,7 +6241,9 @@
         "description": "(m, -e): Pfiff (Üb2 We2 Pl1 / wh 101). ↑pfüüffe.",
         "sources": "[auch Pfiif (wh: \"alte. Gen. im OL\"), Pfǜff (Üb2 We2)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "pfüüffe"
+        ]
     },
     {
         "term": "Pflanz·blätz",
@@ -5676,7 +6274,8 @@
         "sources": "[urspr. 'Bezeichnung eines dumpfen Schalls' (Id) ◆ in Id 5, 1166 nur and. Bedd.; SI-Wb: 'kurzer, unterdrückter Laut']",
         "tags": [],
         "synonyms": [
-            "Fydutz"
+            "Fydutz",
+            "Schùtz"
         ]
     },
     {
@@ -5685,7 +6284,8 @@
         "sources": "[auch Pfyyffi (sds: Dü Wü Fr), Pfüüffli (We1), Pfyyfli (fa) ◆ Id 5,1068]",
         "tags": [],
         "synonyms": [
-            "Fùùrza"
+            "Fùùrza. ❷ Tabakspfeife",
+            "Pfüüffa"
         ]
     },
     {
@@ -5746,7 +6346,8 @@
         "tags": [],
         "synonyms": [
             "Brätte",
-            "Laade"
+            "Laade. bes. in • Ra",
+            "wärche"
         ]
     },
     {
@@ -5763,7 +6364,8 @@
         "tags": [],
         "synonyms": [
             "uuflùùffe",
-            "uufpuusse"
+            "uufpuusse. ZSS",
+            "gnüegelet"
         ]
     },
     {
@@ -5771,7 +6373,9 @@
         "description": "(-et): prahlen, angeben (Üb1 Ta2 Re1). ↑plodere.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "plodere"
+        ]
     },
     {
         "term": "Pluuse",
@@ -5779,7 +6383,7 @@
         "sources": "[auch Bluuse (Üb1 / Kolly; aj) ◆ frz blouse 'Kittel', dessen Herkunft unklar; auch ins Pat übernommen als blouze, blouje (GPSR, Currat); vom Auslaut -e könnte das mask. Genus in SE beeinflusst sein; die moderne Bed. 'Teil der Frauenbekleidung' kommt frz und dt erst Ende 19. Jh. auf ◆ fehlt im Id; vgl. SI-Wb: Pluse, m 'Männerkittel' (alte Q)]",
         "tags": [],
         "synonyms": [
-            "Chittḷ"
+            "Chittḷ. ZSS"
         ]
     },
     {
@@ -5794,7 +6398,9 @@
         "description": "(f, -e): Pause (wh 65). • Ra.: Pousa mache erholen, ausruhen (allg.); ↑lüe.",
         "sources": "[aus der Schriftspr. entlehnt]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "lüe"
+        ]
     },
     {
         "term": "Prässel",
@@ -5809,7 +6415,8 @@
         "sources": "[mhd beraemen 'beschmutzen' ◆ Id 6,885]",
         "tags": [],
         "synonyms": [
-            "braame"
+            "braame",
+            "schwarz"
         ]
     },
     {
@@ -5857,7 +6464,7 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "gnaau"
+            "gnaau. ANT"
         ]
     },
     {
@@ -5881,7 +6488,9 @@
         "description": "(f, -e): Prise (allg.). ↑Rümli1.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Rümli1"
+        ]
     },
     {
         "term": "pschuele",
@@ -5900,7 +6509,9 @@
         "synonyms": [
             "drilege",
             "trùmpiere",
-            "tüüsche"
+            "vùrseckle",
+            "vùrwǜtsche",
+            "Chaḷb"
         ]
     },
     {
@@ -5909,7 +6520,8 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "gnüegele"
+            "gnüegele",
+            "stecke"
         ]
     },
     {
@@ -5965,7 +6577,9 @@
         "description": "(m, -ǜǜ-): Baum mit süssen, kl. Tafelbirnen (Gu1 Ta1 Pl1). ↑Birebùùm.",
         "sources": "[auch Pǜschelibiirebùùm (Gu1 Ta1)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Birebùùm"
+        ]
     },
     {
         "term": "pǜtsche",
@@ -5986,14 +6600,18 @@
         "description": "(f, -ene): Bäuerin (allg.); d Püüri het gwärwiiseret (pm 43); ↑Puur.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Puur"
+        ]
     },
     {
         "term": "pyggöörle",
         "description": "(-et): Spickenspiel machen, Zeig- od. Mittelfinger spicken u. etwas/jmdn. treffen (We2); ↑polätzle.",
         "sources": "[zu Pyggüüra ]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "polätzle"
+        ]
     },
     {
         "term": "pypääperle",
@@ -6001,7 +6619,8 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "büüssele"
+            "büüssele. ZSS",
+            "aaijele"
         ]
     },
     {
@@ -6011,7 +6630,10 @@
         "tags": [],
         "synonyms": [
             "schnouse",
-            "stybyze"
+            "stybyze. stääle",
+            "stuuche",
+            "uusrùùbe",
+            "nää"
         ]
     },
     {
@@ -6032,7 +6654,8 @@
             "Räbstock",
             "Räbtruba",
             "Spaliertruba",
-            "Wyystock"
+            "Wyystock. ZSS",
+            "Trübḷ"
         ]
     },
     {
@@ -6042,7 +6665,12 @@
         "tags": [],
         "synonyms": [
             "Schiff1",
-            "Schǜtti"
+            "Schǜtti. Höydöri",
+            "Schwetti",
+            "Strubuusseta",
+            "Stùùbeta",
+            "Zyysse",
+            "Gschwader"
         ]
     },
     {
@@ -6064,7 +6692,9 @@
         "description": "(gg-et): rechen (allg.; sds 6,137: Dü Pl); ▲gaartne, ▲sùmmere. ↑ waḷmle, zämemache. ZSS: uuf~.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "waḷmle"
+        ]
     },
     {
         "term": "Radyggù",
@@ -6086,7 +6716,11 @@
         "sources": "[auch Ggränggù (Ta1 OL2), Ggranggù (Wü1 Gi1), Dim. Ranggli (Wü2), Ranggeli (Gu1) ◆ Bed.1 ev. zu germ *rank 'aufgerichtet, gestreckt', lautl. beeinflusst v. ranggen; Bed. 2.a) zu schwzdt ranggen, mhd ranken (-gg-) 'einen «Rank» tun, sich hin und her bewegen', davon übertr. Bed. b), da unruhiges Vieh sich schlechter entwickelt, von hier aus c) u. d) ◆ Id 6,1121: Ränggel 'schnell aufgeschossene Person' (LU, ZH); Ranggel 'schlecht gehaltenes Vieh' (Simm.)]",
         "tags": [],
         "synonyms": [
-            "Ranggifǜdle"
+            "Ranggifǜdle. vgl. Anhang 1",
+            "kl.",
+            "kl.",
+            "kränkl.",
+            "mickeriges Ding"
         ]
     },
     {
@@ -6095,7 +6729,7 @@
         "sources": "[auch Rapsi (pk), Dim. Rapsli (Re1) ◆ Id 6,1217]",
         "tags": [],
         "synonyms": [
-            "Rabier"
+            "Rabier. ❷ Maschine zum Zerkleinern"
         ]
     },
     {
@@ -6103,14 +6737,18 @@
         "description": "f, -e): Raspel, Art grobe Feile für Holz (allg.). ↑Fiela.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Fiela"
+        ]
     },
     {
         "term": "rätschpliziere",
         "description": "(gg-t): erklären, erläutern: a soe het Wyntschis Hans di hütigi Wältlaag grätschpliziert (vs GuC87); ↑pratike.",
         "sources": "[ev. Kreuzung zw. rätsche 'unnötig reden' u. frz expliquer 'erklären' ◆ Einzelbeleg]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "pratike"
+        ]
     },
     {
         "term": "Rebaarbere·saassa",
@@ -6164,7 +6802,10 @@
         "sources": "[auch Ryys (Pl1 Ss1) ◆ 1. Wort u. Ding bald † ◆ mhd rise, f 'Halde, Gebirgsrinne' ◆ Id 6,1356]",
         "tags": [],
         "synonyms": [
-            "Pöörtli"
+            "Pöörtli. ZSS",
+            "Laden",
+            "fäḷdere",
+            "chiigle"
         ]
     },
     {
@@ -6172,23 +6813,25 @@
         "description": "(m, -le): ❶ Drehknüppel zum Festziehen des Seils auf Fuhrwerken (Dü1 Wü1 Ta1 / wh 63); SYN: Schiitḷ. ❷ magere Person (übertr. / Ta1 Gi2); vgl. Anhang 1.",
         "sources": "[auch Reetù (Gi2) ◆ mhd reitel 'Drehknüppel'; das zu reiten 'bereit machen' ◆ Id 6,1658]",
         "tags": [],
-        "synonyms": [
-            "Schiitḷ"
-        ]
+        "synonyms": []
     },
     {
         "term": "ring·mäḷchig",
         "description": "(-er, -scht): leicht zu melken (Üb1). ↑mäḷche.",
         "sources": "[Id 4,194]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "mäḷche"
+        ]
     },
     {
         "term": "Ritz",
         "description": "(m, -e): mit Gras bewachsener Berghang (wh 48); ZSS: Höy~. • Ra.: z Ritz gaa Vieh zum Weiden in die Berghänge führen (wh 48); ↑frässe.",
         "sources": "[Dim. Ritzli ◆ mhd ri\u000f 'Riss, Ritze; Umkreis' ◆ Id 6,1927]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "frässe"
+        ]
     },
     {
         "term": "Rödli",
@@ -6259,7 +6902,10 @@
             "Penggḷ",
             "Rybḷ",
             "Spare",
-            "Tosse"
+            "Tosse. ZSS",
+            "unbehandelter",
+            "minimal entasteter Pflock",
+            "Ascht"
         ]
     },
     {
@@ -6267,9 +6913,7 @@
         "description": "(n, -le): ❶ Unordnung, Durcheinander, bes. von Kindern (Si1); SYN: Dùchenann. ❷ Rahmschicht auf gekochter Milch (Ta1 Ss1); SYN: Rumm1.",
         "sources": "[Bed.1 zu schwzdt Rudel 'sich geräuschvoll bewegende, dichtgedrängte Schar' (Id); Bed.2 zu Rüdla ◆ Id 6,626]",
         "tags": [],
-        "synonyms": [
-            "Dùchenann"
-        ]
+        "synonyms": []
     },
     {
         "term": "Rüemi·hùtta",
@@ -6297,7 +6941,9 @@
             "Rudḷ",
             "Rüdla",
             "Schlängge",
-            "Spinelenetz"
+            "Spinelenetz. Chnächts/Chüersch) Hose",
+            "Mǜḷch",
+            "Grǜǜbe"
         ]
     },
     {
@@ -6306,7 +6952,9 @@
         "sources": "[auch rondäle (Pl1) ◆ ev. zu schwzdt Rundelle, frz rondelle 'Windlicht der Feuerwehr', aufgrund des Lärms eines Feuerwehreinsatzes ◆ Id 6,1046: Verb nur FR]",
         "tags": [],
         "synonyms": [
-            "rùmple"
+            "rùmple",
+            "zerspringen",
+            "stǜǜrme"
         ]
     },
     {
@@ -6328,14 +6976,18 @@
         "description": "(gg-et): auf einer Rutschbahn rutschen (Fr2 Pl2); ↑ waagle, zyble.",
         "sources": "[auch rùtschbäänle (Pl2)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "waagle"
+        ]
     },
     {
         "term": "Rùùch",
         "description": "(m, kein Pl.): Rauch (wh 185). ↑Tùùm.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Tùùm"
+        ]
     },
     {
         "term": "Rüüfta",
@@ -6352,7 +7004,9 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "rangschiere"
+            "rangschiere. ZSS",
+            "wegschaffen",
+            "vùrsoorge"
         ]
     },
     {
@@ -6377,7 +7031,8 @@
         "sources": "[auch Rytigampfi (Aeby)]",
         "tags": [],
         "synonyms": [
-            "Ryttiseili"
+            "Ryttiseili",
+            "Balangssa"
         ]
     },
     {
@@ -6386,7 +7041,8 @@
         "sources": "[Id 6,65: 'Küchenraffel' (nur AG)]",
         "tags": [],
         "synonyms": [
-            "Rabier"
+            "Rabier. ❷ Hanfmühle",
+            "Hächla"
         ]
     },
     {
@@ -6402,7 +7058,9 @@
         "sources": "[Id 7,398; vgl. Stalder: zsääges 'schier, fast' (nur FR)]",
         "tags": [],
         "synonyms": [
-            "rede"
+            "rede. ZSS",
+            "chüechle",
+            "hüüe"
         ]
     },
     {
@@ -6420,7 +7078,8 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "Sächsi"
+            "Sächsi",
+            "Zaaḷ"
         ]
     },
     {
@@ -6442,7 +7101,9 @@
         "description": "(m, -mane): Sensenmann, Bild für den Tod: mit dùm gröesere Huuffe giit de Sägessemaa fynner ùm (pb Verse83); ↑Hutätä.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Hutätä"
+        ]
     },
     {
         "term": "Sakrischtyy",
@@ -6507,7 +7168,8 @@
             "Pääggeli",
             "Pääggḷ",
             "Päägsḷ",
-            "Wùlesöyli"
+            "Wùlesöyli. U-BEGRIFFE",
+            "Biigla"
         ]
     },
     {
@@ -6530,7 +7192,7 @@
         "sources": "[Id 8,321]",
         "tags": [],
         "synonyms": [
-            "wärche"
+            "wärche. ZSS"
         ]
     },
     {
@@ -6542,7 +7204,8 @@
             "Chefi",
             "Gfängnis",
             "Ggaschù",
-            "Loch"
+            "Loch. Chrùtza",
+            "Chischta"
         ]
     },
     {
@@ -6560,7 +7223,8 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "schaabe"
+            "schaabe. SYN",
+            "aazǜnte"
         ]
     },
     {
@@ -6568,14 +7232,18 @@
         "description": "(m, -ö-): Skorbut, Zahnfleischblutung (Pl1 Ss1); ↑ Bǜḷdena, Wùùrmhuus.",
         "sources": "[prakt. † ◆ ält. hochdt Scharbock 'Skorbut' ◆ Id 4,1132]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Bǜḷdena"
+        ]
     },
     {
         "term": "schattig",
         "description": "(-er, -scht): schattig (allg. / wh 75). ↑fiischter.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "fiischter"
+        ]
     },
     {
         "term": "Scheitù",
@@ -6597,7 +7265,8 @@
         "sources": "[mhd schier 'schnell, sogleich; fast']",
         "tags": [],
         "synonyms": [
-            "zägehägi"
+            "zägehägi. • Raa",
+            "affei"
         ]
     },
     {
@@ -6606,7 +7275,9 @@
         "sources": "[Wort u. Ding bald † ◆ a) urspr. mit der Schwertscheide verglichen; b) verallgemeinert ◆ Id 8,223: nur FR]",
         "tags": [],
         "synonyms": [
-            "Vattermöörder"
+            "Vattermöörder",
+            "Hemmlischraage",
+            "Ùnderbrǜschtli"
         ]
     },
     {
@@ -6614,14 +7285,18 @@
         "description": "(f, -e): ❶ Schiene (wh 91, 189); ❷ Holzsplitter (wh 103); ↑Schǜpfa.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Schǜpfa"
+        ]
     },
     {
         "term": "Schinter",
         "description": "(m, unveränd.): ❶ Quäler, Folterknecht (pb S-4); ZSS: Mùùrte~. ❷ Abdecker von Tieren (pb S-4); ↑Mǜǜrder. ❸ Jasser, der einer Stichkarte zurückbehält, um einen besseren Stich abzuwarten (Ta1).",
         "sources": "[mhd schinder 'Quäler; Folterknecht; Abdecker' ◆ Id 8, 911]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Mǜǜrder"
+        ]
     },
     {
         "term": "Schlaaf·aadera",
@@ -6630,7 +7305,8 @@
         "tags": [],
         "synonyms": [
             "Schlääffa",
-            "Schlaagaadera"
+            "Schlaagaadera",
+            "Stǜǜrna"
         ]
     },
     {
@@ -6647,7 +7323,9 @@
         "tags": [],
         "synonyms": [
             "läcke",
-            "uuflappe"
+            "uuflappe",
+            "Läcka",
+            "schnabùliere"
         ]
     },
     {
@@ -6665,7 +7343,8 @@
         "sources": "[auch Schläägli (Gu UL)]",
         "tags": [],
         "synonyms": [
-            "Häärzynfakt"
+            "Häärzynfakt",
+            "Häärzschlaag"
         ]
     },
     {
@@ -6674,7 +7353,7 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "schlǜǜpfe"
+            "schlǜǜpfe. ❷ schwerfällig"
         ]
     },
     {
@@ -6682,7 +7361,9 @@
         "description": "(f, -e): Fuder, Menge, die auf einen Schlitten passt (wh 125). ↑Blatteta.",
         "sources": "[zu Schlitte; zu -eta s. Choorbeta ]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Blatteta"
+        ]
     },
     {
         "term": "schloorggne",
@@ -6690,7 +7371,8 @@
         "sources": "[zu Schloorgge ◆ Id 9,648]",
         "tags": [],
         "synonyms": [
-            "tschotschele"
+            "tschotschele",
+            "stǜndele"
         ]
     },
     {
@@ -6698,7 +7380,10 @@
         "description": "(-er, -scht): zitternd, bes. von gebrechl. Menschen. ↑aḷt. / ↑Schlotteri.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "aḷt",
+            "Schlotteri"
+        ]
     },
     {
         "term": "Schlùfibueb",
@@ -6712,7 +7397,9 @@
         "description": "(m, -bǜǜm): unterster, waagrechter Dachbalken, trägt das Vordach (Anderegg 1,268). ▲Tach. ↑ Raafe, Tachhoḷz.",
         "sources": "[ev. zu mhd slifbalke 'Querbalken unter Zimmerdecke'; mhd slif 'Abgeschliffenheit'; zu mhd sliufen 'schlüpfen, hindurchgehen' ◆ fehlt in Ma-Wbb]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Raafe"
+        ]
     },
     {
         "term": "Schlǜǜpf·räche",
@@ -6727,7 +7414,8 @@
         "sources": "[Id 8,484]",
         "tags": [],
         "synonyms": [
-            "Zybyse"
+            "Zybyse. • Ra",
+            "zybysle"
         ]
     },
     {
@@ -6743,7 +7431,7 @@
         "sources": "[wh: \"für FR ist (gegen BE) -e- charakteristisch\" ◆ Id 9, 883]",
         "tags": [],
         "synonyms": [
-            "arlicke"
+            "arlicke. • Raa"
         ]
     },
     {
@@ -6760,7 +7448,9 @@
         "description": "(m, -eni): Begleiter des St. Nikolaus, meist mit Sack u. Rute (allg.). ↑Santiklous. vgl. Anhang 1.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Santiklous"
+        ]
     },
     {
         "term": "Schnaaggli",
@@ -6771,7 +7461,8 @@
             "Gruppboona",
             "Grupperli",
             "Höckerli",
-            "Schnaaggiboona"
+            "Schnaaggiboona",
+            "Pfaffioola"
         ]
     },
     {
@@ -6780,7 +7471,8 @@
         "sources": "[auch Schnäfili (Gi2 Si1 Ss1), Schnäfù (Pl2 Ss2), Schnäbeli (Si1) ◆ zu schnäfle ◆ Id 9,1150]",
         "tags": [],
         "synonyms": [
-            "Schnyfeli"
+            "Schnyfeli",
+            "Ggùùffela"
         ]
     },
     {
@@ -6830,7 +7522,9 @@
         "description": "(m, -ü-): ❶ Schnurrbart (sds 4,18); ↑Haar. ❷ ungemäht gebliebener Mahdenrand (pb S-4).",
         "sources": "[Id 9,1430]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Haar"
+        ]
     },
     {
         "term": "Schnuur",
@@ -6860,14 +7554,18 @@
         "description": "(f, -e): a) Putzen des Stalllägers (pb S-7); b) zusammengescharrter Haufen, Stallmist (pb S-7); ↑Bùrreta.",
         "sources": "[zu schoore; zu -eta s. Wǜscheta ]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Bùrreta"
+        ]
     },
     {
         "term": "Schorr·graabe",
         "description": "(m, -ää-): Kotgraben, Abflussgraben im Viehstall (sds 7,226); bym Mǜschte bǜn i stùùrna choe wyn a Wider, ass ii by mana Haar i Schorgraabe troelet weeri (pb Spät108f). ↑Lääger.",
         "sources": "[auch Schürgraabe (wh 34, 110)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Lääger"
+        ]
     },
     {
         "term": "schreeg ",
@@ -6875,7 +7573,12 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "schlǜmm"
+            "schlǜmm",
+            "kurios",
+            "ungewöhnlich",
+            "kurlig",
+            "zwäärisch",
+            "zwaḷble"
         ]
     },
     {
@@ -6884,7 +7587,11 @@
         "sources": "[SI-Wb]",
         "tags": [],
         "synonyms": [
-            "strùùpfe"
+            "strùùpfe. /",
+            "zuschneiden von Holz",
+            "Ziegelsteinen",
+            "schable",
+            "Höyschroota"
         ]
     },
     {
@@ -6900,7 +7607,9 @@
         "sources": "[Id 13,88]",
         "tags": [],
         "synonyms": [
-            "pùschlewyys"
+            "pùschlewyys",
+            "mäḷchterewyys",
+            "rùpfwyys"
         ]
     },
     {
@@ -6917,14 +7626,18 @@
         "description": "(g-et): plagen, schikanieren, zurechtweisen: wan er ne bym Wärhe het wele schuerygle wyn a Schuelbueb (pb Isi54); nùme nit esi la schuerygle (ar 36); ↑ höḷke, sandutte.",
         "sources": "[† ◆ mhd schürn 'antreiben' (vgl. hochdt (Feuer) schüren) wurde zu mhd schürgen 'schieben, treiben' weitergebildet mit Verkleinerungsformen schürgeln, schur(i)geln; das eingeschobene i wurde gedehnt und das Wort volksetym. an schuh-riegeln oder -ringeln angelehnt (dwb) ◆ Id 1,153: Ost-CH; vgl. SI-Wb; BS-Wb]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "höḷke"
+        ]
     },
     {
         "term": "Schǜffli",
         "description": "(n, -eni): a) kl. Schiff. b) Weberschiffchen, meist aus Buchsbaumholz (Pl1). ▲Gstüdḷ. ↑wääbe.",
         "sources": "[Id 13,358]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "wääbe"
+        ]
     },
     {
         "term": "Schùggela",
@@ -6941,7 +7654,8 @@
         "sources": "[lautl. Variante zu Schinnbock; zur Lautung s. Anhang 3.2 u. 3.13]",
         "tags": [],
         "synonyms": [
-            "Schinnbock"
+            "Schinnbock",
+            "Bock"
         ]
     },
     {
@@ -6949,7 +7663,9 @@
         "description": "(f, -e): Sparren zum Heben des untersten Teil des Dachs. ↑Schǜpfitach.",
         "sources": "[Fachwort Dachdecker ◆ Id 12,186]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Schǜpfitach"
+        ]
     },
     {
         "term": "schùscht",
@@ -6964,7 +7680,8 @@
         "sources": "[Id 8,1580]",
         "tags": [],
         "synonyms": [
-            "schlingge"
+            "zetten",
+            "äärpǜpme"
         ]
     },
     {
@@ -6973,7 +7690,7 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "tuuch"
+            "tuuch. ZSS"
         ]
     },
     {
@@ -6982,7 +7699,7 @@
         "sources": "[veraltet ◆ ev. zu Schüür ◆ Id 8,1224]",
         "tags": [],
         "synonyms": [
-            "Pächter"
+            "Pächter. ZSS"
         ]
     },
     {
@@ -6997,14 +7714,20 @@
         "description": "(f, -e): ❶ Türschwelle (sds 7,170); bys zùr Schwöla, wa niemer drùber chùnt, wo no cha blaase Schwelle zum Tod (pb Isi11); ▲Tǜǜr. ↑Stǜǜrzḷ. ZSS: Tǜǜr~. ❷ Balken, der auf dem Fundament aufliegt u. auf dem die Holzkonstruktion aufgebaut wird (Anderegg 1,259).",
         "sources": "[auch Schwela (sds: Gu Üb Ss), Schwöla (pb) ◆ Id 9,1815]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Stǜǜrzḷ"
+        ]
     },
     {
         "term": "schwarz",
         "description": "(schwerzer/-ä-/-ö-, schwerzescht/-ä-/-ö-): schwarz (allg. / wh 76, 90, 99); hinderyha isch is [ds Wätter] emù ganz schwarz choe (pb Isi19); ↑schwarzlocht. / ↑ Faarb, preeme, Schwerzi. ZSS: brann~, choole~. • Ra.: schwarz choo vor den Ùùge ohnmächtig werden (Ss1); ↑kye.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "schwarzlocht",
+            "Faarb",
+            "kye"
+        ]
     },
     {
         "term": "Schwarz·thee",
@@ -7018,30 +7741,34 @@
         "description": "(-er, -scht): schwerfällig, mühsam: schweerfälig lùùffe: mühsam gehen (Gu Gi1); ↑trùntschle.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "trùntschle"
+        ]
     },
     {
         "term": "schwente",
         "description": "(g-et): ❶ ausreuten, zB wilde Tännchen in Alpweiden, Jungwuchspflege (Gu1 SE1 / wh 95); SYN: rütte. ❷ bei gefällten Bäumen Rinde entfernen (Fr1 Pl1); ▲hoḷze. SYN: fääle, schääre. ↑(d Tǜtscheni) pùtze.",
         "sources": "[auch schwänte (Gu1 UL1 Fr1 / wh: See) ◆ veraltend ◆ mhd swenden 'schwinden machen, abnehmen lassen'; vgl. hochdt Schwende 'Rodung' ◆ Id 9,1939: -nt- in Alpen]",
         "tags": [],
-        "synonyms": [
-            "rütte"
-        ]
+        "synonyms": []
     },
     {
         "term": "Schwick",
         "description": "(m, -e): nur in • Ra.: är chùnt im Schwick sofort, im Nu, bald (pb S-7); ↑ denù, tuttswytt.",
         "sources": "[schwzdt Schwick 'blitzartige Bewegung, kurzer Blick, Augenblick', dessen Herkunft unbekannt ◆ Id 9,1801]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "denù"
+        ]
     },
     {
         "term": "Schwiizi",
         "description": "(f, -ene): ❶ gedämpfte Butter od. Fett als Sauce, zB über Bratwurst, Gemüseeintopf, etc. (allg1 Dü2 Ta2 We2); ↑Saassa. ZSS: Zǜbele~. ❷ Schweissung, Verbindung: die va'n Ehrst giltigi Schwihzi [bim Hochzit] het der Pfahrer g'macht (FZ 17.6.1865).",
         "sources": "[auch Schweizi (Gu) ◆ älter ◆ zu schwiize ◆ Id 9,2224]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Saassa"
+        ]
     },
     {
         "term": "Schwöla",
@@ -7055,7 +7782,10 @@
         "description": "(m, -ǜ-): ❶ Pilz (wh 101, 166, 181); ▲Ggwächs, ▲Spyys. U-BEGRIFFE: Bole2, Chnolebletter, Eierschwùmm, Flǜǜgepǜḷz, Habicht, Moorchla, Schampyniong, etc. ↑Pǜḷzschnitta. ZSS: Habichte~, Matte~. ❷ Reinigungsschwamm (wh 101, 166, 181); ↑Gäscher.",
         "sources": "[Stucki 1917,134]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Pǜḷzschnitta",
+            "Gäscher"
+        ]
     },
     {
         "term": "Schwyne·bena",
@@ -7085,9 +7815,7 @@
         "description": "(f, -e): ❶ Scheibe, a) Glasscheibe (wh 106, 189); ZSS: Chnöy~, Grampoḷ~, Krach~. b) Scheibe Brot (neu / Üb2); SYN: Schnitta. ❷ schöne Frau (Jugend / Ta2 Si2); vgl. Anhang 1. • Ra.: nit ganz ùf de Schyba dumm (Gi1).",
         "sources": "[ev. von Bed.1.a) auf 2 übertr.]",
         "tags": [],
-        "synonyms": [
-            "Schnitta"
-        ]
+        "synonyms": []
     },
     {
         "term": "Schyli1",
@@ -7095,7 +7823,9 @@
         "sources": "[auch Schyyli (ms) ◆ mhd schîe, f/m 'Zaunpfahl; Umzäunung mit Pfählen' ◆ Id 8,1]",
         "tags": [],
         "synonyms": [
-            "Latta"
+            "Latta",
+            "Schwǜre",
+            "Lùùbeläädli"
         ]
     },
     {
@@ -7112,7 +7842,9 @@
         "description": "(m, unveränd.): Ski (allg.); ↑ Fesslituba, Schlitte, Zybyse.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Fesslituba"
+        ]
     },
     {
         "term": "schyyssig",
@@ -7171,7 +7903,8 @@
         "sources": "[zu siike; zu -eta s. Dräcketa ◆ Id 7,146: Seichete ]",
         "tags": [],
         "synonyms": [
-            "Pyschleta"
+            "Pyschleta",
+            "anhaltender"
         ]
     },
     {
@@ -7179,7 +7912,9 @@
         "description": "(gsùnge): singen (allg. / wh 208); sing iis sing etwas vor (wh 193); ↑ hǜǜpe, jutze, tüderle.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "hǜǜpe"
+        ]
     },
     {
         "term": "siù",
@@ -7193,7 +7928,9 @@
         "description": "(m, -ää-): Salat (allg.; sds 6,200 / wh 56); grüena Salaat Kopfsalat (Si1); ▲Spyys. U-BEGRIFFE: Chrösche, Endyyvi, Nǜssler, (rooti) Rüebli, Schyggere, Zùckerhuet, etc. ↑Hǜǜtli. ZSS: Frùcht~, Hǜǜtli~, Nǜssler~.",
         "sources": "[auch Solaad (sds: Ss), Salaat (sds: Wü Ta), Salaad (sds: Dü Fr Ta He) ◆ -o- Lautung in SE älter ◆ Id 7,689]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Hǜǜtli"
+        ]
     },
     {
         "term": "Sooḷ·läder",
@@ -7235,7 +7972,9 @@
         "description": "(g-et): Stroh zum Flechten spalten (wh 74). ↑treetle.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "treetle"
+        ]
     },
     {
         "term": "spanyyfle",
@@ -7250,7 +7989,7 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "lùùffe"
+            "lùùffe. ❷ Ausflug machen"
         ]
     },
     {
@@ -7263,7 +8002,11 @@
             "gstaabig",
             "spattig",
             "stüüff",
-            "vùrspöriget"
+            "vùrspöriget. ANT",
+            "lahm",
+            "beim Gehen",
+            "Arbeiten",
+            "tschaḷpet"
         ]
     },
     {
@@ -7325,7 +8068,10 @@
         "sources": "[auch spritze (wh) ◆ Id 10,990]",
         "tags": [],
         "synonyms": [
-            "godere"
+            "godere",
+            "verspritzen",
+            "brägle",
+            "kaḷfaktere"
         ]
     },
     {
@@ -7334,7 +8080,13 @@
         "sources": "[auch Spiḷ (wh)]",
         "tags": [],
         "synonyms": [
-            "Gginggeli"
+            "Gginggeli. ZSS",
+            "Match",
+            "198); SYN",
+            "Vorspielen",
+            "Theaterspiel",
+            "spiile",
+            "Riis2"
         ]
     },
     {
@@ -7350,7 +8102,11 @@
         "sources": "[auch Staafù (Gi1 Ss1), Staffù (Gu1 Wü1 Ta1 Pl1 Si1 / pk), Stafḷ (wh; Rappo), Stafù (Dü1 Re1 / ms) ◆ bald † ◆ mhd stavel 'Viehlager auf der Alp'; zu lat stabulum 'Stall' (Kluge) ◆ Id 10,1394: 1.b) nur FR]",
         "tags": [],
         "synonyms": [
-            "Bäärghǜtta"
+            "Bäärghǜtta",
+            "ein",
+            "zwei Häuser allein",
+            "Bättḷ",
+            "Färich"
         ]
     },
     {
@@ -7358,7 +8114,9 @@
         "description": "(f, -e): weisse, schmalblättrige Narzisse (Wü1 / Thürler). ↑Meerzegglogga.",
         "sources": "[SI-Wb; BzH 1931,91]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Meerzegglogga"
+        ]
     },
     {
         "term": "Stächer",
@@ -7383,7 +8141,9 @@
         "description": "(f, -e): Kletterei, Kraxlerei: jetz ersch het di jùscht Stägereta aagfange (Kolly 41); ↑Tanechläbereta.",
         "sources": "[zu stägere; zu -eta s. Schlegleta ]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Tanechläbereta"
+        ]
     },
     {
         "term": "Stamm",
@@ -7391,7 +8151,7 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "Trömḷ"
+            "Trömḷ. ZSS"
         ]
     },
     {
@@ -7408,7 +8168,9 @@
         "description": "(f, -e): Station, a) Haltestelle (allg.); b) des Kreuzwegs, der Bittprozession (Ta1 / wh 61); ↑Chrützi.",
         "sources": "[zu b) Dim. Stazyöönli (Ta1)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Chrützi"
+        ]
     },
     {
         "term": "Stempenyy",
@@ -7438,7 +8200,16 @@
         "tags": [],
         "synonyms": [
             "Fäḷse",
-            "Stimocke"
+            "Stimocke. Flue",
+            "Grien",
+            "Gsamd",
+            "Tosse. ZSS",
+            "Hagelkorn",
+            "Grimasse",
+            "unzufriedene",
+            "unfreundliche Miene",
+            "Chaḷch",
+            "Hagḷ"
         ]
     },
     {
@@ -7477,7 +8248,13 @@
         "sources": "[Dim. Stöörli (vs) ◆ wohl zu stören im Sinn einer Störung der Zunftordnung (dwb, Kluge) ◆ Id 11,1250: CH]",
         "tags": [],
         "synonyms": [
-            "Rùpf"
+            "Rùpf. ❷ Arbeit im Haus eines Kunden um Kost u. Lohn",
+            "bes. Sattler",
+            "Schuhmacher",
+            "Metzger",
+            "Näherin",
+            "Schneiderin",
+            "Rümli1"
         ]
     },
     {
@@ -7485,7 +8262,9 @@
         "description": "(n, -eni): Kinderwagen für gr. Kinder (Gi2). ↑Wäägeli.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Wäägeli"
+        ]
     },
     {
         "term": "stottere",
@@ -7501,14 +8280,18 @@
         "description": "(g-t): strafen (wh 210). ↑püesse.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "püesse"
+        ]
     },
     {
         "term": "Streeḷ",
         "description": "(m, -le): Kamm (allg. / wh 57). ↑ Ackliiper, Bǜǜrschta, Luuser, Pygudi, Wùlechaarta. ZSS: Luuser~.",
         "sources": "[auch Strööu (Gu2 Dü Ta He2 Gi2 Re2 Si2) ◆ mhd strael 'Kamm'; wohl dasselbe Wort wie Strahl (Kluge)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Ackliiper"
+        ]
     },
     {
         "term": "strodle",
@@ -7524,21 +8307,28 @@
         "description": "(m, -e-/-ä-): mit Stroh gefüllter Sack, zB als Matratze, Deckbett (Gu1 Ta1 Ss1); ↑ Madratz, Tachbett.",
         "sources": "[Wort u. Ding bald †]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Madratz"
+        ]
     },
     {
         "term": "Strubuusseta",
         "description": "(f, -e): raues Wetter, starker Wind, Regen (pb S-4); ↑ Lùft, Rään.",
         "sources": "[zu strubuusse; zu -eta s. Schlegleta ◆ Id 14,1944: nur BE]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Lùft"
+        ]
     },
     {
         "term": "stryyche",
         "description": "(het gstriche): streichen, a) über etwas hinfahren: [de Byschof] hät mù a bitz Sauba a d Stirna gstriche (fa Religion); b) bestreichen, zB Stück Brot (aj); ↑saḷbe. c) malen, bemalen (wh 106, 207); ↑ ùbermaaḷe, ziichne. • Ra.: epper chene ùf ds Broot stryyche so zahm, dass man alles mit jmdm. machen könnte: anderi [Lanntieger] sy asoo zaam gsy, dass mù si wie Anke hetti chene ùf ds Brot stryyche (aj Alergattigs8).",
         "sources": "[auch stryyhe (wh)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "saḷbe",
+            "ùbermaaḷe"
+        ]
     },
     {
         "term": "stuber",
@@ -7554,7 +8344,8 @@
         "tags": [],
         "synonyms": [
             "descheriere",
-            "geschpliziere"
+            "geschpliziere. ❷ Streitgespräch führen",
+            "aaranze"
         ]
     },
     {
@@ -7570,7 +8361,9 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "meere"
+            "meere. ❷ stimmen",
+            "gyge",
+            "waar"
         ]
     },
     {
@@ -7579,7 +8372,8 @@
         "sources": "[auch Stùngger (Wü1)]",
         "tags": [],
         "synonyms": [
-            "Poppḷ"
+            "Poppḷ. ZSS",
+            "Gstùngg"
         ]
     },
     {
@@ -7597,7 +8391,10 @@
         "sources": "[Bed.1 bald † ◆ Bed.1 u. 2: verwandt mit hochdt stauchen 'stossen, verstauchen', das aus dem Niederdt/Niederländ. stammt (Kluge) ◆ Id 10,1321: Bed.1.b) u. Ra.: nur FR]",
         "tags": [],
         "synonyms": [
-            "ùmanää"
+            "ùmanää. ZSS",
+            "Stùch",
+            "stoosse",
+            "pytsche"
         ]
     },
     {
@@ -7608,7 +8405,8 @@
         "synonyms": [
             "schwindlig",
             "trǜmmlet",
-            "tubetänzig"
+            "betrunken",
+            "Öpfḷ/Pömmḷ"
         ]
     },
     {
@@ -7656,7 +8454,8 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "etlech"
+            "etlech",
+            "Wǜǜsch"
         ]
     },
     {
@@ -7726,7 +8525,9 @@
         "description": "(g-et): säugen, die Saugflasche geben, stillen (wh 77, 155, 210). ↑ stǜle, suge.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "stǜle"
+        ]
     },
     {
         "term": "Suurchabis~",
@@ -7740,7 +8541,9 @@
         "description": "(n, unveränd.): Souvenir, Andenken: [si] sy de Hüüser naa di Suwenier ga yysammle (Vaucher 37); ↑Chraam.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Chraam"
+        ]
     },
     {
         "term": "Sygerett",
@@ -7748,7 +8551,8 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "Sygaretta"
+            "Sygaretta",
+            "Tubak"
         ]
     },
     {
@@ -7771,7 +8575,13 @@
         "sources": "[auch Tägḷ (wh; FN) ◆ Bed.1.a) prakt. † ◆ mhd tëgel '(Schmelz-)Tiegel', aus lat tegula 'Pfanne' (dwb) ◆ Id 12,1104: 1.a) nur BE]",
         "tags": [],
         "synonyms": [
-            "Ööḷfùnzla"
+            "Ööḷfùnzla. Cheerza",
+            "Füür",
+            "Lampa",
+            "Lämpeli",
+            "Liecht. ZSS",
+            "Bübi",
+            "Cheerza"
         ]
     },
     {
@@ -7780,7 +8590,8 @@
         "sources": "[auch Taarggiwärch (Pl1) ◆ zu schwzdt targge 'ungeschickt mit schmieriger Masse hantieren, etwas/sich damit beschmutzen'; ev. zu mhd terken 'dunkel machen, besudeln', doch unsicher (Id 13,1561)]",
         "tags": [],
         "synonyms": [
-            "Mooreryy"
+            "Mooreryy",
+            "Gschrǜft"
         ]
     },
     {
@@ -7791,7 +8602,9 @@
         "synonyms": [
             "Düwe",
             "Flummbett",
-            "Oberbett"
+            "Oberbett. Sprüersack",
+            "Strousack",
+            "Lùùbsack"
         ]
     },
     {
@@ -7816,7 +8629,9 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "Taḷpe"
+            "Taḷpe",
+            "Schweinshaxe",
+            "Fleischspeise"
         ]
     },
     {
@@ -7824,23 +8639,25 @@
         "description": "(f, -e): Festanlass, an dem Leute an einem entasteten u. eingeseiften Stamm hinaufklettern, um Preise in der Baumkrone zu holen (Thürler); ▲Bruuch. ↑Stägereta.",
         "sources": "[zu (ùf a) Tana chläbere; zu -eta s. Tanzeta ◆ BzH 1929, 33]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Stägereta"
+        ]
     },
     {
         "term": "Tann",
         "description": "(n, unveränd.): ❶ Tanne (wh 101); SYN: Tana. ❷ kl. Tannenwäldchen (gehoben); SYN: Waaḷ1. ❸ häufiger Flurname.",
         "sources": "",
         "tags": [],
-        "synonyms": [
-            "Tana"
-        ]
+        "synonyms": []
     },
     {
         "term": "tanze",
         "description": "(-et): tanzen (wh 148); wener afe noech zum Huus cho ist, so kört er gîge o tanze (Stalder 1819: UL); [sî elter Sohn] ghört d Museg o d's Tanze (Stalder: OL); ↑Tanzeta.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Tanzeta"
+        ]
     },
     {
         "term": "Tätä",
@@ -7870,21 +8687,27 @@
         "description": "(m, -ö-): Dengelstock zum Schärfen der Sense (Üb1 / wh 131). ↑Sägessa.",
         "sources": "[auch Tängelistock (Üb1)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Sägessa"
+        ]
     },
     {
         "term": "Tesseer",
         "description": "(n, unveränd.): Nachspeise, Dessert (allg.); ▲Spyys. U-BEGRIFFE: Frùchtsalaat, Glassa, Ggreem, Meering, Tùùrta, Wascheräng, etc. ↑ Ggaffi, Nydla.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Ggaffi"
+        ]
     },
     {
         "term": "Tierlibùùm",
         "description": "(m, -ǜǜ-): ❶ Kornellkirschbaum (pb S-8); ↑Chriesbùùm. ❷ Wirtshaus in Freiburg (Fr).",
         "sources": "[auch Tyrlibùùm ◆ † ◆ Id 4,1247: ganze CH im 19. Jh.; Bosshard 1978,203]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Chriesbùùm"
+        ]
     },
     {
         "term": "Tiili",
@@ -7914,7 +8737,9 @@
         "description": "(n, unveränd.): Brustleibchen der Frauen (Üb2 Ta2). ↑Lybla.",
         "sources": "[neu ◆ engl top 'oberster Teil; Spitze']",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Lybla"
+        ]
     },
     {
         "term": "Tortyggoly",
@@ -7930,16 +8755,16 @@
         "description": "(k. Steig.): ❶ P. Perf. von ↑traage1. ❷ tragend, trächtig von Kühen: ob tragenù oder leerù, ob gstieret ù wenn (pm 12); trage Chüe ù Rǜnner hii na dryne, vierne Maanet vùrworffe (Vaucher 24); ANT: leer.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "traage1"
+        ]
     },
     {
         "term": "Träber",
         "description": "(m, unveränd.): ❶ Treber, Mosterei-Rückstände (Üb2 We1); SYN: Träschter. ❷ Branntwein aus den Mosterei-Rückständen (Re1 / wh 104); ▲Schnaps. SYN: Träschter.",
         "sources": "[bald † ◆ mhd trëber 'Rückstand bei der Most-, Bierherstellung' ◆ Id 14,58: BE, BS, FR]",
         "tags": [],
-        "synonyms": [
-            "Träschter"
-        ]
+        "synonyms": []
     },
     {
         "term": "Traguuner",
@@ -7956,7 +8781,9 @@
         "sources": "[mhd trapen, traben 'gleichmässig gehen, traben' ◆ Id 14,1241]",
         "tags": [],
         "synonyms": [
-            "fùngge"
+            "fùngge. ZSS",
+            "muule",
+            "stampfe"
         ]
     },
     {
@@ -7993,7 +8820,8 @@
         "sources": "[auch Trǜschta (Dü1 Wü1), Dim. Trischli (wh)]",
         "tags": [],
         "synonyms": [
-            "Birling"
+            "Birling. Tǜscha",
+            "Puppi"
         ]
     },
     {
@@ -8002,7 +8830,11 @@
         "sources": "[auch Tremḷ (Gu1 / wh), Trämù (Üb2), Trǜmù (Ta1 He2) ◆ älter ◆ ahd tremil 'Balken; Riegel'; zur Lautung s. Anhang 3.2 ◆ Id 14,990]",
         "tags": [],
         "synonyms": [
-            "Stamm"
+            "Stamm. ❷ gr.",
+            "rundes Holzstück",
+            "Bauholz",
+            "104); SYN",
+            "Hoḷz"
         ]
     },
     {
@@ -8096,7 +8928,8 @@
         "sources": "[auch trǜǜme (neu / Fr2)]",
         "tags": [],
         "synonyms": [
-            "trǜǜmere"
+            "trǜǜmere. ZSS",
+            "trùùgge"
         ]
     },
     {
@@ -8123,7 +8956,8 @@
         "tags": [],
         "synonyms": [
             "rùpfe",
-            "strùùpfe"
+            "strùùpfe. schnùùrpfe. ZSS",
+            "boosgge"
         ]
     },
     {
@@ -8132,7 +8966,11 @@
         "sources": "[zu tschädere ◆ Id 8,1497: schättere ]",
         "tags": [],
         "synonyms": [
-            "tschädere"
+            "tschädere",
+            "klirren",
+            "scheppern",
+            "zerschellen",
+            "vùrsprätzle"
         ]
     },
     {
@@ -8141,7 +8979,7 @@
         "sources": "[auch Tschingge (pk; Stalder) ◆ 1. zu ahd zinko 'vorspringender Teil'; 2. zu ital cinque 'fünf' ◆ Stalder: Tschinggen (nur FR)]",
         "tags": [],
         "synonyms": [
-            "Zingge"
+            "Zingge. ZSS"
         ]
     },
     {
@@ -8166,7 +9004,8 @@
         "sources": "[auch tschǜḷd (Pl1) ◆ aus d Schùḷd 'die Schuld' ◆ Id 8,650]",
         "tags": [],
         "synonyms": [
-            "schùlig"
+            "schùlig",
+            "Güḷttitḷ"
         ]
     },
     {
@@ -8177,7 +9016,9 @@
         "synonyms": [
             "Chùppela",
             "Grùppa",
-            "Rǜǜbi"
+            "Rǜǜbi. ❷ Büschel",
+            "kl. Staude",
+            "Kùntigent"
         ]
     },
     {
@@ -8185,7 +9026,9 @@
         "description": "(Pl.): Jeans, eng geschnittene Baumwollhose (allg.). ↑Hose.",
         "sources": "[auch Tschyns (Dü1 He1 We2 Pl1)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Hose"
+        ]
     },
     {
         "term": "Tǜber",
@@ -8199,7 +9042,15 @@
         "description": "(tuet, taa): tun, machen (wh 165ff, 213); tue iis gyge musiziere etwas (wh 193); ZSS: ùber~. • Raa.: gnue tue sich abrackern (Wü1 Fr1); no we si heiloos muess ggnue tue fùr ùber d Stääga uuff (pb Verse84); ↑päärze. • grooss tue: är het nit groess ta, wäge syr Chraft (pm 71); wier chennte no vǜlmee groess tue, aber wyr törffe nit wäge de Stüüre prahlen, angeben (pb S-7); ↑plodere. • guet tue sich benehmen; gedeihen (pb S-1a) • liid tue schlimm treiben; lärmen; sich abmühen; streiten (allg.); ↑ flegere, päärze. • tùmm tue Unsinn machen: di andere [hi] nùme glachet ù tùm ta ù sy mit ùm Chaubli i de Matta ùmma gsprùnge (fa Religion) • Wee tue Schmerzen bereiten: tue di no Wee! (We1); tue der no Wee! (Ta1); das het era hörter wee taa weder Schleeg (pb Spät127) • isi i d Brùscht tue prahlen, angeben: «i wott nit an uusglùgnata Mässdiener syy», tuen ii mi i d Brùscht (ms 105f); ↑plodere. • ùf d Bii tue a) aufstellen (Ta2); b) antreiben: i wǜü dä Fink ùf d Bii tue (ms 119); ↑hüüe. • z Bäärg tue auf die Alp geben (Üb2); ↑bäärge. • z Huuffe tue anhäufen: nahi het er di Choole usaggrǜblet ù si z Huuffe taa (pm 38); ↑tǜsche. • z lige tue schlafen legen: i mues mi ga z lige tue (Gu2); ↑annilige. • z line tue aufweichen, einlegen (Wü1 / wh 148) • as tuet/tüege si epa soùft es wird wohl genug sein (ar 71) • as tüegis oo (asoo) es gehe trotzdem, sei trotzdem genug (pk).",
         "sources": "[Ind. Präs. Pl. in Gu Dü Wü: wier tye, ier tyet, si tye; Konj. tyegi; sonst wier tüe, ier tüet, si tüe; Konj. tüegi, teegi (Wü Üb Fr ML OL)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "päärze",
+            "plodere",
+            "flegere",
+            "hüüe",
+            "bäärge",
+            "tǜsche",
+            "annilige"
+        ]
     },
     {
         "term": "Tüela",
@@ -8207,7 +9058,9 @@
         "sources": "[auch Tuela (Ss) ◆ veraltet ◆ mhd tüele 'Vertiefung, Wunde'; vgl. hochdt Tal ◆ 2. Einzelbeleg ◆ Id 12,1706: Tüela (CH-ML), Tuela (Alpen)]",
         "tags": [],
         "synonyms": [
-            "Chääla"
+            "Chääla. ZSS",
+            "Hùùli",
+            "Fùùrza"
         ]
     },
     {
@@ -8222,14 +9075,19 @@
         "description": "(f, -e): Fuder, Menge, die auf einen Zweiradkarren passt, zB Steine, Erde, Gras, Kartoffeln (allg1 Üb2 ML2 OL2); Zbindes Chnächt, wa mit era Tùmmerta Mǜscht umewäg gsy isch (fa Chatz); ▲Mengi. ↑ Bääreta, Blatteta, Chareta, Chruegeta, Pfaneta. • Ra.: a Tùmmerta Fǜngg gää wütend zertreten, mit Fusstritten eindecken (Wü1 Ta1); ↑vùrfùngge.",
         "sources": "[auch Tùmmerata (Re1), Tùmbereta (Üb1) ◆ älter ◆ zu Tùmmer; zu -eta s. Choorbeta ]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Bääreta",
+            "vùrfùngge"
+        ]
     },
     {
         "term": "Tǜpfi",
         "description": "(n, -eni): ❶ kl. Kochtopf (pb S-4); ↑Tùpfeli. ❷ abschätzig für a) elegantes, eingebildetes Mädchen (Gu UL Fr Ta We Re2 Si1 Pl1 Ss); hǜbsch uufgmǜtzt sy di drüü Tǜpfeni erschine (Aeby 39); b) zimperliches Mädchen (Wü2 He1 ML2 Gi1 Re1 Si2 Pl2); c) unbeholfenes Mädchen (Dü); vgl. Anhang 1.",
         "sources": "[Bed.1 zu mhd tupfen 'Topf'; unklar, ob Bed.2 auch hierher ◆ Id 13,993]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Tùpfeli"
+        ]
     },
     {
         "term": "Tǜscheta",
@@ -8252,7 +9110,9 @@
         "description": "(f, -e): gelbblühende Blume, bes. Troll-, Sumpfdotterblume (sds 6,117f: Wü); ↑Ankebunya.",
         "sources": "[Id 5,72]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Ankebunya"
+        ]
     },
     {
         "term": "tuuch",
@@ -8262,7 +9122,9 @@
         "synonyms": [
             "scheniert",
             "schüüch",
-            "tùùsam"
+            "tùùsam. yyzoge",
+            "zämetschätteret. ❷ missmutig",
+            "aygschlaage"
         ]
     },
     {
@@ -8270,7 +9132,9 @@
         "description": "(f, -ene): unerwartet gr. Zeitdauer (allg1 Wü2 Üb2 Ta2 He2 Re2 Si2 Pl2 Ss2); det hät er a Tüüfùslengi dranùmma zylenderet (fa Religion); ↑ Rùng, Wǜḷ, Wǜǜsch, Zytt.",
         "sources": "[Tüüfḷs- als Verstärkung ◆ fehlt so in Ma-Wbb]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Rùng"
+        ]
     },
     {
         "term": "tǜǜpele",
@@ -8278,7 +9142,10 @@
         "sources": "[auch töypele (Gu1), tǜǜbele (Wü2 We2 Si2), tǜbele (Re1 Si1) ◆ zu mhd toup 'gehör-, gefühllos; närrisch', schwzdt taub bes. 'zornig' (zum Verb vgl. Kuhn 1961,76, Hodler 1911,21); in FR hat das Verb ungewöhnlich viele alte Unterbedeutungen des Adjektivs beibhalten ◆ Id 13,951/969: nur and. Bedd., vgl. BE-Wb: töupele 'zornig sein, schmollen']",
         "tags": [],
         "synonyms": [
-            "saassere"
+            "saassere",
+            "Streit suchen",
+            "muuḷtrùme",
+            "höḷke"
         ]
     },
     {
@@ -8332,7 +9199,9 @@
         "description": "(-et): (zu) viele Kinder haben u. dadurch in Armut geraten: si hii ùberchinet (pb S-4); ↑bùchoo.",
         "sources": "[aus *über-kinden ◆ Id 3,350: BE, BS]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "bùchoo"
+        ]
     },
     {
         "term": "Ùber·gschüe",
@@ -8354,7 +9223,9 @@
         "sources": "[auch ǜberoort (Gu1 Wü Fr1 He1 Re1) ◆ zu mhd ort 'äusserster Punkt'; über 'darüber hinaus' ◆ fehlt im Id; vgl. SI-Wb: 'daneben'; BE-Wb: 'erledigt, vollbracht']",
         "tags": [],
         "synonyms": [
-            "toot"
+            "toot",
+            "ùberöörtere",
+            "fort"
         ]
     },
     {
@@ -8370,7 +9241,8 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "dǜrab"
+            "dǜrab. • Ra",
+            "mǜnzele"
         ]
     },
     {
@@ -8441,7 +9313,9 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "drùnder"
+            "drùnder. ❷ untere",
+            "flekt. Adj",
+            "ùnder"
         ]
     },
     {
@@ -8459,7 +9333,10 @@
         "sources": "[auch Ùnnerzùùg (pm) ◆ veraltet ◆ Anderegg 1,295]",
         "tags": [],
         "synonyms": [
-            "Höḷse"
+            "Höḷse. ZSS",
+            "Byyschtaḷ",
+            "Jass",
+            "schinte"
         ]
     },
     {
@@ -8485,7 +9362,8 @@
         "tags": [],
         "synonyms": [
             "Monduur",
-            "Tünigg"
+            "Tünigg",
+            "Tracht"
         ]
     },
     {
@@ -8501,7 +9379,10 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "usalùùffe"
+            "usalùùffe. ❷ erfolgreich enden",
+            "a) gelingen",
+            "schaffen",
+            "Handel tätigen"
         ]
     },
     {
@@ -8509,7 +9390,9 @@
         "description": "(-gsprǜtzt): ❶ herausspritzen. ❷ herausprusten mit vollem Mund (Ta2). ↑apǜre.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "apǜre"
+        ]
     },
     {
         "term": "üsersch",
@@ -8539,7 +9422,10 @@
         "description": "(Part.): ❶ auf, hinauf (wh 62, 107, 121, 135); ↑ùf. ZSS: dǜr~, häl~, oben~. ❷ kurz für: aufstehen: am Aabe nie nider ùn am Morge nie uuf (Aeby 13); hopp, uuf itz (We1); ↑vǜraschnaagge.",
         "sources": "[das Adverb lautet uuf, die Präposition ùf 'auf']",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "ùf",
+            "vǜraschnaagge"
+        ]
     },
     {
         "term": "uuffaare",
@@ -8556,7 +9442,9 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "bǜre"
+            "bǜre. ❷ offen halten",
+            "tuuffe",
+            "Uufgaabe"
         ]
     },
     {
@@ -8594,7 +9482,9 @@
         "description": "(n, unveränd.): Erst-August-Feuer (wh 131). ↑Eerschtag-Ùùgschte.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Eerschtag-Ùùgschte"
+        ]
     },
     {
         "term": "Uurgross·muetti",
@@ -8610,7 +9500,9 @@
         "description": "(Pron.): ❶ uns, refl., betont (allg. / wh 166); wier hii üüs hütt säuber gschlaage (Dü2 We2); vgl. Anhang 2. ❷ uns, betont, Dat./Akk. des Personalpronomens ↑wier; ǜǜs, üüs (wh 97); üüs Schlùfibuebe het mù mit an era Stanga derdǜǜr gholfe (pm 69); vgl. Anhang 2.",
         "sources": "[auch ǜǜs (wh)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "wier"
+        ]
     },
     {
         "term": "uus·chrottne",
@@ -8645,7 +9537,9 @@
         "description": "(-ggrǜckt): ausrücken, a) ins Feld marschieren (milit.); b) zur Feldarbeit gehen: nam z Morge isch mù ùmmi uusgrǜckt (pm 15); ↑Stole (i ~ gaa).",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Stole"
+        ]
     },
     {
         "term": "uus·schoore",
@@ -8659,7 +9553,9 @@
         "description": "(-et): ausspielen, umdribbeln (Sport / We2). ↑schutte.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "schutte"
+        ]
     },
     {
         "term": "uuszye",
@@ -8667,7 +9563,9 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "jùfle"
+            "jùfle. ❷ wegziehen",
+            "andere Wohnung suchen. ❸ Tisch verlängern",
+            "schlaa"
         ]
     },
     {
@@ -8728,7 +9626,10 @@
         "description": "(g-et): Völkerball spielen (Üb1 He2 Pl2); ↑gùmele. / ↑Vöḷkerbaḷ.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "gùmele",
+            "Vöḷkerbaḷ"
+        ]
     },
     {
         "term": "voorlötscht",
@@ -8749,7 +9650,9 @@
         "description": "(-er, -scht): vorder, vorn befindlich, a) räuml. (wh 99, 164, 192); b) zeitl.: vodera Sùnntig (Ta1); ↑zeersch.",
         "sources": "[heute meist voder (Ta1 / wh) ◆ voder kann heute 'vorder' od. 'von dir' bedeuten]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "zeersch"
+        ]
     },
     {
         "term": "vǜḷ",
@@ -8758,7 +9661,12 @@
         "tags": [],
         "synonyms": [
             "toḷ",
-            "wäseli"
+            "wäseli. meeder",
+            "menga",
+            "stüüff",
+            "dick",
+            "Hüüffene",
+            "vǜǜrig"
         ]
     },
     {
@@ -8766,7 +9674,9 @@
         "description": "(-gfeeschet): hervorkramen, wieder auffinden (Si1). ↑ nüele, vǜratǜsche.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "nüele"
+        ]
     },
     {
         "term": "vùrbene",
@@ -8774,7 +9684,7 @@
         "sources": "[Id 4,1318: Gross-BE, FR]",
         "tags": [],
         "synonyms": [
-            "vùrgene"
+            "vùrgene. ANT"
         ]
     },
     {
@@ -8790,7 +9700,8 @@
         "sources": "[Id 4,2009]",
         "tags": [],
         "synonyms": [
-            "Massggierta"
+            "Massggierta",
+            "Massgga"
         ]
     },
     {
@@ -8799,7 +9710,11 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "gschente"
+            "gschente. vùrfuerwärche",
+            "vùrhùnze",
+            "vùrsawatte",
+            "vùrtonnere",
+            "vùrchachle"
         ]
     },
     {
@@ -8807,7 +9722,9 @@
         "description": "(-er, -scht): zerrissen, zerzaust: ds meischta isch verchuttet, verschrisse vertrǜckt ù verzatteret em Bode gglääge (aj Rollimoos162); ↑vùrzatteret.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "vùrzatteret"
+        ]
     },
     {
         "term": "vùrfluecht",
@@ -8815,7 +9732,10 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "sackerdyy"
+            "sackerdyy",
+            "sehr",
+            "extrem",
+            "liid"
         ]
     },
     {
@@ -8856,7 +9776,8 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "vùrtryybe"
+            "vùrtryybe. ❷ zerspringen",
+            "zerplatzen"
         ]
     },
     {
@@ -8865,7 +9786,8 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "vùrhüenere"
+            "vùrhüenere. • Raa",
+            "arwärffe"
         ]
     },
     {
@@ -8873,7 +9795,9 @@
         "description": "(-et): schlecht machen, anschwärzen: dù teetisch gschiider muuse ù suechtisch d Zägge i dyr Wösch, statt ander Lüt z vùrluuse (ms 72); ↑uusflegere.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "uusflegere"
+        ]
     },
     {
         "term": "vùrmùùrggse",
@@ -8897,7 +9821,8 @@
         "sources": "[auch verecke (wh)]",
         "tags": [],
         "synonyms": [
-            "stäärbe"
+            "stäärbe",
+            "vùreckt"
         ]
     },
     {
@@ -8906,7 +9831,9 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "vùrggaaggere"
+            "vùrggaaggere. ❸ zugrunde richten",
+            "sawatte1",
+            "vùrtäle"
         ]
     },
     {
@@ -8932,7 +9859,9 @@
         "tags": [],
         "synonyms": [
             "Giischt",
-            "Hǜrni"
+            "Hǜrni. Schlööwi",
+            "Siin",
+            "Grǜtz"
         ]
     },
     {
@@ -8940,14 +9869,19 @@
         "description": "(-er, -scht): staunend, überrascht: i ha no nie epper ùf di Moda vùrstuuneti ggsee (pb Verse34); ↑ Männli (mache), (Ùùge mache wy) Stoossbäärerödli, Wùḷche (ùs aḷne ~ kyyt).",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Männli"
+        ]
     },
     {
         "term": "vùrtiile",
         "description": "(-tǜḷt/-tiḷt): verteilen, a) intrans. anderen geben (allg.); ↑ vùrschutte, vùrtraage. b) trans. ausbreiten: de Mǜscht ga vùrtiile (Wü1); ↑chliine.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "vùrschutte",
+            "chliine"
+        ]
     },
     {
         "term": "vùrtrǜcke",
@@ -8957,7 +9891,11 @@
         "synonyms": [
             "vùrmache",
             "vùrmuesle",
-            "vùrtonnere"
+            "vùrtonnere. stùngge",
+            "vùrfùngge",
+            "vùrmǜǜrde",
+            "vùrschameniere",
+            "rapse"
         ]
     },
     {
@@ -8972,7 +9910,9 @@
         "description": "(-et): intrans. durch Witterungseinflüsse verändert werden, zB Holz (Fr1 Si2). ↑ggwittere.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "ggwittere"
+        ]
     },
     {
         "term": "vùrzele",
@@ -8980,7 +9920,9 @@
         "sources": "[auch vùrzöle (We2 Si2), verzöle (Wü1 He2), verzele (Pl2)]",
         "tags": [],
         "synonyms": [
-            "pratike"
+            "pratike. • Ra",
+            "rede",
+            "kaḷfaktere"
         ]
     },
     {
@@ -8989,7 +9931,9 @@
         "sources": "[auch fǜǜrig (wh)]",
         "tags": [],
         "synonyms": [
-            "ùberflǜssig"
+            "ùberflǜssig. z vǜḷ",
+            "Ùberwärt",
+            "vǜḷ"
         ]
     },
     {
@@ -8998,7 +9942,11 @@
         "sources": "[auch wo (Gu1 Dü1 Wü1 Fr1 He1 allg2), wan (wh: \"vor Vokalen\")]",
         "tags": [],
         "synonyms": [
-            "wana"
+            "wana",
+            "welche",
+            "-r",
+            "-s",
+            "relat. Satzanschluss"
         ]
     },
     {
@@ -9007,7 +9955,10 @@
         "sources": "[Dim. Wäägli ]",
         "tags": [],
         "synonyms": [
-            "Treeja"
+            "Treeja. • Raa",
+            "Gassa",
+            "Wyys",
+            "atflye"
         ]
     },
     {
@@ -9016,7 +9967,9 @@
         "sources": "[zu Waagli ]",
         "tags": [],
         "synonyms": [
-            "gygampfe"
+            "gygampfe",
+            "wäägele",
+            "zwaḷble"
         ]
     },
     {
@@ -9094,7 +10047,8 @@
         "sources": "[auch wedele (Gu1 Üb1 Fr1) ◆ Id 15,464: 1. nur BE, FR]",
         "tags": [],
         "synonyms": [
-            "gäärble"
+            "gäärble. ❷ stürzen",
+            "fallen"
         ]
     },
     {
@@ -9125,7 +10079,9 @@
         "description": "(f, -e): Gestell zum Waschen im Brunnentrog, mit Leisten u. vier Beinen (Üb1 He1); ↑ Wäsch, Zǜber.",
         "sources": "[auch Wöschbäära (Üb1 He1) ◆ Wort u. Ding prakt. †]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Wäsch"
+        ]
     },
     {
         "term": "waschle",
@@ -9133,7 +10089,9 @@
         "sources": "[veraltet ◆ wohl lautmalend; kaum zu schwzdt wäsche (gegen Stalder, dwb) ◆ Stalder: 'dummes Zeug schwatzen']",
         "tags": [],
         "synonyms": [
-            "zylendere"
+            "zylendere. ❷ zu schnell",
+            "144); SYN",
+            "zwaḷble"
         ]
     },
     {
@@ -9155,7 +10113,9 @@
         "description": "(n, unveränd.): a) Wetter (wh 104, 186); schöe Wätter (wh 192); U-BEGRIFFE: Chöḷti, Giecht, Ggùgger2, Ggwitter, Hitz, Lùft, Näbḷ, Rään, Rüüchi, Schnee, Sùna, Wùḷcha. ZSS: Byse~, Hùdḷ~, Rùmpḷ~, Schloderi~. b) Unwetter: aber as mau (...) hät es as ganz as liids Wätter ggä (fa Religion); ↑Ùwätter.",
         "sources": "[auch Wääter (wh 104: \"alte Frauen im OL\")]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Ùwätter"
+        ]
     },
     {
         "term": "Wätterwann",
@@ -9173,7 +10133,9 @@
             "Bobooli",
             "Lyde",
             "Päärzeta",
-            "Schmäärze"
+            "Schmäärze. U-BEGRIFFE",
+            "Aafaḷ",
+            "blessiere"
         ]
     },
     {
@@ -9181,7 +10143,9 @@
         "description": "(f, kein Pl.): Wärme (wh 42, 75). ANT: Chöḷti. ↑Hitz.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Hitz"
+        ]
     },
     {
         "term": "weli?",
@@ -9210,7 +10174,8 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "Schlüüfstii"
+            "Schlüüfstii. Stifass",
+            "Sägessa"
         ]
     },
     {
@@ -9228,7 +10193,11 @@
         "sources": "[bald † ◆ ahd wiggila 'Kauz, Eule, Uhu' ◆ 1.b) Einzelbeleg ◆ Id 15,1022]",
         "tags": [],
         "synonyms": [
-            "Chutz"
+            "Chutz",
+            "Eule",
+            "Tootevogḷ",
+            "Hùùri",
+            "Hutätä"
         ]
     },
     {
@@ -9252,7 +10221,11 @@
         "description": "(-er, -escht): ❶ schräg, windschief (Fr1); ↑zwäärisch. ❷ dünn, abgemagert (Wü1 Üb1 Ta1 Re1); ↑pring. ❸ schwach, elend, zB vor Hunger (Gu1 Dü1 Wü1 Fr1 ML1 Si1 Pl1 Ss1); nai het er mit amena stùùrne Hübù, wintscha, mit gamege Chnöw müesse ga Chrutt meeije (pb Isi62); ↑ leer, schwyttig.",
         "sources": "[auch wǜntsch (Dü1 Wü1 Fr1 Ta1 Re1) ◆ veraltet ◆ Adj.-Ableitung auf -isch zur Sippe von mhd winden 'biegen, drehen, wenden'; vgl. dänisch, schwedisch vind 'schief' (dwb); hochdt windschief, windschaffen sind wohl spätere Verdeutlichungen ◆ Stalder: BE, LU; SI-Wb; UR-Wb; BE-Wb]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "zwäärisch",
+            "pring",
+            "leer"
+        ]
     },
     {
         "term": "wo1",
@@ -9266,7 +10239,9 @@
         "description": "(n, kein Pl.): Volleyball, Sportart. ↑ Bassgettbaḷ, Handbaḷ.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Bassgettbaḷ"
+        ]
     },
     {
         "term": "Wölo",
@@ -9287,7 +10262,9 @@
         "description": "(f, -e): Holzgabel zum Verzetten von Heumaden (Wü1). ↑Äärnt.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Äärnt"
+        ]
     },
     {
         "term": "wùa",
@@ -9328,14 +10305,18 @@
         "description": "(sich gg-et): a) sich wundern, sich fragen (refl.); as het si gwùnderet, wy dr Miggel z Schlag chämi (pm 82); b) neugierig sein, interessiert nachfragen (intrans.); är hep mersch fǜǜr ù pfǜǜr va sälber arzölt, oni ass ii ha müesse wùndere (pb Spät139); ↑Wùnder (nää).",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Wùnder"
+        ]
     },
     {
         "term": "Wùle·chaarta",
         "description": "(f, -e): Kardätsche, Wollenkarde, zwei mit Drahtzacken dicht besetzte Bretter zum Rupfen (Karden) der Wolle (wh 131, 189); ↑ Chaartebock, Strigḷ.",
         "sources": "[auch Wùlechaarte, m (wh) ◆ † ◆ mhd karte 'Kardendistel; Werkzeug der Tuchmacher'; zu ital carda, lat cardus 'Distel' ◆ Id 3,491 nur: Chaarte, Vieh-, Stall-, Bauele-, doch nicht Wùlechaarte ]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Chaartebock"
+        ]
     },
     {
         "term": "Wùnd·chlee",
@@ -9349,7 +10330,9 @@
         "description": "(gg-t/ggwùntsche): wünschen (wh 97, 177); da het er gwuntsche, sî Hunger mit Schwînebohne gstille (Stalder 1819: UL); ↑ gglùschte, bigääre.",
         "sources": "[auch wǜǜsche (wh: \"†\"), wǜnsche (wh: \"neu\") ◆ zur Lautung s. Anhang 3.15]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "gglùschte"
+        ]
     },
     {
         "term": "Wǜrtschaft",
@@ -9372,14 +10355,18 @@
         "description": "(Part.): egal, Ausruf der Gleichgültigkeit: dasch mier doch wùùrscht (Re1); hùndewùùrscht (Ta1); ↑miera.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "miera"
+        ]
     },
     {
         "term": "wüvḷ?",
         "description": "(Pron.): a) wie viel? (allg.); wyvǜll hescht dù gminnt [fùr Loon]? (pm 21); ↑wy menga. vgl. Anhang 2. b) wie viel, sehr viel: we vel Täglöhner se doch e mym Atts Huus, de oberflösseg z'ässe hee (Stalder 1819: OL).",
         "sources": "[auch wyvel (Stalder), wüvùu (Gi)]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "wy"
+        ]
     },
     {
         "term": "wy",
@@ -9395,7 +10382,7 @@
         "tags": [],
         "synonyms": [
             "vawäge",
-            "wäge"
+            "wäge. ❷ während"
         ]
     },
     {
@@ -9404,7 +10391,8 @@
         "sources": "[auch wysidiere (Ta1 Gi1 Ss1), wisidiere (wh) ◆ lat visitare 'besuchen']",
         "tags": [],
         "synonyms": [
-            "fisediere"
+            "fisediere. psueche",
+            "chǜḷte"
         ]
     },
     {
@@ -9412,7 +10400,9 @@
         "description": "(f, -e): nur in • Ra.: Wysytte mache (He1 We1 Ss1) / z Wysytte gaa (Ss1) / z Visite syy jmdn. besuchen: wa si zùr Madam Ana z Visite gsy isch (pb Verse33); ↑wysitiere.",
         "sources": "[auch Visita (pb) ◆ frz visite 'Besuch']",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "wysitiere"
+        ]
     },
     {
         "term": "Wyy·bäärg",
@@ -9430,7 +10420,8 @@
         "tags": [],
         "synonyms": [
             "Lächa",
-            "Teich"
+            "Teich. See",
+            "Gglùnte"
         ]
     },
     {
@@ -9494,7 +10485,9 @@
         "description": "(n, -gleser/unveränd.): Einmachglas (Gu2 Wü1 Fr2 Ta2 Si1); ▲Gfääs. ↑Ggomfitüürglaas.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Ggomfitüürglaas"
+        ]
     },
     {
         "term": "yyrgend·wo",
@@ -9550,7 +10543,11 @@
         "sources": "[auch zägehegi (pb) ◆ veraltend ◆ Reimformel seit dem 16. Jh. belegt; Erklärungen zahlreich und unsicher ◆ Id 2,1079: nur BE-OL, Schwb., Rigg., FR]",
         "tags": [],
         "synonyms": [
-            "hegihegi"
+            "hegihegi. ❷ beinahe",
+            "nahe dran",
+            "wooḷmääḷ",
+            "Haar",
+            "vǜretsi"
         ]
     },
     {
@@ -9569,7 +10566,7 @@
         "tags": [],
         "synonyms": [
             "ramisiere",
-            "zämeramisiere"
+            "zämeramisiere. U-BEGRIFFE"
         ]
     },
     {
@@ -9584,16 +10581,16 @@
         "description": "(m, -ä-): ❶ Zapfen (allg. / wh 182); SYN: Tùssḷ. ❷ Zapfengeschmack des Weins (allg.); chǜschtige, gob er Zapfe het (Ss1); ❸ Euterzitze (Gi2); SYN: Tile. ❹ (nur in Zss.) Tannenzapfen. ZSS: Tääle~, Tann~. \u0004 Lohn (derb / neu / We2); SYN: Loon1.",
         "sources": "[Dim. Zäpfli ]",
         "tags": [],
-        "synonyms": [
-            "Tùssḷ"
-        ]
+        "synonyms": []
     },
     {
         "term": "Zeeje·naagḷ",
         "description": "(m, -le): Zehennagel. ↑Zehe.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Zehe"
+        ]
     },
     {
         "term": "Zesihaag",
@@ -9601,7 +10598,8 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "Tujahaag"
+            "Tujahaag",
+            "Zesibùùm"
         ]
     },
     {
@@ -9618,7 +10616,8 @@
         "tags": [],
         "synonyms": [
             "Fingerziig",
-            "Typp"
+            "Fùngg",
+            "voorlütte"
         ]
     },
     {
@@ -9659,7 +10658,9 @@
         "sources": "[mhd ze-rucke 'auf den Rücken, hinter sich' ◆ Id 6,790]",
         "tags": [],
         "synonyms": [
-            "hindertsi"
+            "hindertsi",
+            "vergangen",
+            "zeitl"
         ]
     },
     {
@@ -9669,7 +10670,8 @@
         "tags": [],
         "synonyms": [
             "z",
-            "zue"
+            "zue",
+            "zùm"
         ]
     },
     {
@@ -9706,7 +10708,8 @@
         "sources": "[zu zǜgle; zu -eta s. Schlegleta ]",
         "tags": [],
         "synonyms": [
-            "Zǜgḷchare"
+            "Zǜgḷchare",
+            "Bùrreta"
         ]
     },
     {
@@ -9724,7 +10727,8 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "Läcka"
+            "Läcka",
+            "vom Tier"
         ]
     },
     {
@@ -9732,7 +10736,10 @@
         "description": "(m, -ǜǜ-): ❶ das Ziehen, Zug, zB vom Wind, Rücken eines Spielsteins, Atmen, Trinken (allg. / wh 100, 181); dù bǜsch am Zùùg an der Reihe (Dü1); dä het a wäḷts Zùùg trinkt schnell (We2); ↑Lùft. ZSS: Aa~, Dǜǜr~. ❷ Vorrichtung zum Ziehen, Spannen, Zusammenhalten. ZSS: Ùber~, Ùnder~, Uuf~. ❸ Eisenbahn, Lastzug, Gespann (allg. / wh 100, 181); ↑Waage.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Lùft",
+            "Waage"
+        ]
     },
     {
         "term": "zùy·ggùmpe",
@@ -9764,7 +10771,9 @@
         "description": "(k. Steig.): von der Kuh, die zum zweiten Mal gekalbt hat: we si zweitchälbergi gsy isch (...) isch si d Liitchue choe (pm 75); ↑chaḷbere.",
         "sources": "[Id 3,225: -chälbrig 'abhängiger Wortteil zur Bezeichnung, dass eine Kuh gekalbt hat']",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "chaḷbere"
+        ]
     },
     {
         "term": "Zwihela",
@@ -9778,7 +10787,9 @@
         "description": "(n, -eni): Sehnenscheiden-Entzündung bei Pferden: ds Ross het ds Zwöḷferli (pb S-7); ↑Ross.",
         "sources": "[Stalder nur: Zwiefle, Zwîfle, f 'Krampf, Kolik bei Pferden']",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Ross"
+        ]
     },
     {
         "term": "zwùngener·wyys",
@@ -9812,7 +10823,7 @@
             "patiniere",
             "schlööfle",
             "schlyyfschuene",
-            "zybe"
+            "zybe. faare. ❷ rutschen"
         ]
     },
     {
@@ -9838,7 +10849,8 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "aḷbeniinisch"
+            "aḷbeniinisch",
+            "maanetewyys"
         ]
     },
     {
@@ -9846,7 +10858,9 @@
         "description": "(m, -e): Dienstag (sds 6,9 / wh 111, 161). ↑Wùcha.",
         "sources": "[mhd zîs-tac 'Tag des Gottes Ziu' ◆ Id 12,1062]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Wùcha"
+        ]
     },
     {
         "term": "abschlüüffe",
@@ -9861,7 +10875,9 @@
         "sources": "[veraltend ◆ von konkreter Bed.1.a) 'durch Abtragen eben machen' auf Bed.2 übertr. ◆ Id 14,478]",
         "tags": [],
         "synonyms": [
-            "guete"
+            "guete",
+            "viertle",
+            "Wärt"
         ]
     },
     {
@@ -9877,7 +10893,8 @@
         "sources": "",
         "tags": [],
         "synonyms": [
-            "Schùltera"
+            "Schùltera. Uechs",
+            "Schlǜssḷbii"
         ]
     },
     {
@@ -9893,7 +10910,8 @@
         "sources": "[auch afangs (Fr1 Ta2 Gi2 Si2), afanges (Fr2) ◆ Id 1,718]",
         "tags": [],
         "synonyms": [
-            "afe"
+            "afe. ❷ erst",
+            "zunächst"
         ]
     },
     {
@@ -9919,7 +10937,8 @@
         "tags": [],
         "synonyms": [
             "ay",
-            "yha"
+            "yha",
+            "unten"
         ]
     },
     {
@@ -9941,7 +10960,9 @@
         "description": "(Pron.): allerlei, mask. od. neutr.: alergattigs ùs em Rollimoos (Jungo: Titel); anstatt über allergateg z'prechte (FZ 10.5.1865); ↑ aḷz, mengergattig.",
         "sources": "[auch alergattig (aj) ◆ urspr. Genitivattribut aller Gattig 'von jeder Art']",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "aḷz"
+        ]
     },
     {
         "term": "aḷsa",
@@ -9983,7 +11004,9 @@
         "description": "(Part.): a) anderswo, an einem anderen Ort (wh 56, 154); we mù mengisch köert, wyn is anderschwaar giit (pb S-2); b) anderswohin (wh 164); si isch anderschwaar ggange (Pl1); ↑yyrgendwohii.",
         "sources": "",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "yyrgendwohii"
+        ]
     },
     {
         "term": "Angschthase",
@@ -10000,7 +11023,8 @@
         "sources": "[auch Ouchchǜbli (pm), Ankechǜbù (We1; sds: Wü Fr We), Ankechǜbeli (sds: He) ◆ Id 3,110]",
         "tags": [],
         "synonyms": [
-            "Trooḷchǜbli"
+            "Trooḷchǜbli",
+            "Ankeglaas"
         ]
     },
     {
@@ -10009,7 +11033,7 @@
         "sources": "[mhd binden 'binden'; zur Lautung s. Anhang 3.11 ◆ Id 4,1343]",
         "tags": [],
         "synonyms": [
-            "nǜsche"
+            "nǜsche. ZSS"
         ]
     },
     {
@@ -10017,7 +11041,9 @@
         "description": "(m, -üe-): Kuchen mit einer Masse aus eingedicktem Birnensaft. ↑Bacheta.",
         "sources": "[Huus-Rezäpt 48]",
         "tags": [],
-        "synonyms": []
+        "synonyms": [
+            "Bacheta"
+        ]
     },
     {
         "term": "bitte",
@@ -10025,7 +11051,7 @@
         "sources": "[heute meist bytte ]",
         "tags": [],
         "synonyms": [
-            "arbätte"
+            "aaranze"
         ]
     }
 ]
