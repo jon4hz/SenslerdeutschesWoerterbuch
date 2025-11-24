@@ -3,6 +3,7 @@ import re
 import pdfplumber
 import json
 from dotenv import dotenv_values
+from synonym_extractor import extract_synonyms
 
 class DictionaryParser:
     def __init__(self, pdf_path, start_page=0, end_page=-1):
@@ -107,11 +108,22 @@ class DictionaryParser:
         if cleaned_keyword in entries:
             print(f"Warning! Duplicate keyword: {cleaned_keyword}")
         self.clean_text_block(current_text_block)
+        
+        # Extract description as plain text
+        description = "".join([block["text"] for block in current_text_block])
+        
+        # Extract synonyms from description
+        synonyms = extract_synonyms(description)
+        
         entries[cleaned_keyword] = {
             "term": cleaned_keyword,
             "formatted-description": current_text_block,
-            "description": "".join([block["text"] for block in current_text_block]),
+            "description": description,
         }
+        
+        # Add synonyms if any were found
+        if synonyms:
+            entries[cleaned_keyword]["synonyms"] = synonyms
 
     @staticmethod
     def clean_text_block(text_block):

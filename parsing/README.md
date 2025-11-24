@@ -7,6 +7,14 @@ past years. For those there exists no CSV file and thus one day they have to be
 parsed to be added as well. The file `pdf_parser.py` contains some sample code
 which was used for a proof of concept.
 
+## Features
+The parsing scripts extract structured data from dictionary entries including:
+- **Terms**: The dictionary headwords
+- **Descriptions**: Full text descriptions of each term
+- **Sources**: Etymology and reference information (in brackets)
+- **Tags**: Special classifications (e.g., curse words)
+- **Synonyms**: Automatically extracted from descriptions (indicated by "SYN:" in text)
+
 ## Usage
 (Optional) Create a virtual Python environment.
 ```sh
@@ -26,10 +34,15 @@ pip install -r requirements.txt
 Currently there are 2 working scripts.
 ```sh
 # Script to transform the CSV file into a JSON file compatible with Elasticsearch and the setup script
+# Also extracts synonyms from descriptions (indicated by "SYN:" pattern)
 python csv_to_json.py
 
 # Script to transform the PDF file into a JSON file compatible with Elasticsearch BUT not yet with the setup script
+# Also extracts synonyms from descriptions
 python pdf_to_json.py
+
+# Run tests for the synonym extraction utility
+python synonym_extractor.py
 ```
 
 ## Testing

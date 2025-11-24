@@ -68,6 +68,17 @@
       "formatted-description": {
         "type": "text",
         "analyzer": "description_analyzer"
+      },
+      "synonyms": {
+        "type": "text",
+        "analyzer": "term_analyzer",
+        "search_analyzer": "term_search_analyzer",
+        "fields": {
+          "keyword": {
+            "type": "keyword",
+            "normalizer": "lowercase_normalizer"
+          }
+        }
       }
     }
   }

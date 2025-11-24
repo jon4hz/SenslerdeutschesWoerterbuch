@@ -1,5 +1,5 @@
 import { Component, OnInit, DestroyRef } from '@angular/core';
-import { ActivatedRoute } from '@angular/router';
+import { ActivatedRoute, RouterLink } from '@angular/router';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { SearchResult, SearchService } from '../services/search.service';
 import { MatDividerModule } from '@angular/material/divider';
@@ -7,7 +7,7 @@ import { map, switchMap } from 'rxjs';
 
 @Component({
   selector: 'app-word-page',
-  imports: [MatDividerModule],
+  imports: [MatDividerModule, RouterLink],
   templateUrl: './word-page.component.html',
   styleUrl: './word-page.component.scss',
 })

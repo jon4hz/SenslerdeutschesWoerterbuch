@@ -4,7 +4,10 @@
       "char_filter": {
         "remove_reading_aid_chars": {
           "type": "mapping",
-          "mappings": ["· => ", "∙ => "]
+          "mappings": [
+            "· => ",
+            "∙ => "
+          ]
         }
       },
       "filter": {
@@ -22,39 +25,69 @@
       "analyzer": {
         "term_analyzer": {
           "type": "custom",
-          "char_filter": ["remove_reading_aid_chars"],
+          "char_filter": [
+            "remove_reading_aid_chars"
+          ],
           "tokenizer": "standard",
-          "filter": ["lowercase", "asciifolding", "autocomplete_filter"]
+          "filter": [
+            "lowercase",
+            "asciifolding",
+            "autocomplete_filter"
+          ]
         },
         "term_search_analyzer": {
           "type": "custom",
-          "char_filter": ["remove_reading_aid_chars"],
+          "char_filter": [
+            "remove_reading_aid_chars"
+          ],
           "tokenizer": "standard",
-          "filter": ["lowercase", "asciifolding"]
+          "filter": [
+            "lowercase",
+            "asciifolding"
+          ]
         },
         "description_analyzer": {
           "type": "custom",
-          "char_filter": ["remove_reading_aid_chars"],
+          "char_filter": [
+            "remove_reading_aid_chars"
+          ],
           "tokenizer": "standard",
-          "filter": ["lowercase", "asciifolding"]
+          "filter": [
+            "lowercase",
+            "asciifolding"
+          ]
         },
         "phonetic_analyzer": {
           "type": "custom",
-          "char_filter": ["remove_reading_aid_chars"],
+          "char_filter": [
+            "remove_reading_aid_chars"
+          ],
           "tokenizer": "standard",
-          "filter": ["lowercase", "koelner_phonetic"]
+          "filter": [
+            "lowercase",
+            "koelner_phonetic"
+          ]
         }
       },
       "normalizer": {
         "lowercase_normalizer": {
           "type": "custom",
-          "char_filter": ["remove_reading_aid_chars"],
-          "filter": ["lowercase"]
+          "char_filter": [
+            "remove_reading_aid_chars"
+          ],
+          "filter": [
+            "lowercase"
+          ]
         },
         "asciifolding_normalizer": {
           "type": "custom",
-          "char_filter": ["remove_reading_aid_chars"],
-          "filter": ["lowercase", "asciifolding"]
+          "char_filter": [
+            "remove_reading_aid_chars"
+          ],
+          "filter": [
+            "lowercase",
+            "asciifolding"
+          ]
         }
       }
     }
@@ -83,6 +116,17 @@
       "formatted-description": {
         "type": "text",
         "analyzer": "description_analyzer"
+      },
+      "synonyms": {
+        "type": "text",
+        "analyzer": "term_analyzer",
+        "search_analyzer": "term_search_analyzer",
+        "fields": {
+          "keyword": {
+            "type": "keyword",
+            "normalizer": "lowercase_normalizer"
+          }
+        }
       }
     }
   }

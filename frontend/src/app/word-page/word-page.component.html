@@ -25,6 +25,19 @@
           <p>No definition</p>
         }
       </div>
+
+      @if (wordEntry.synonyms && wordEntry.synonyms.length > 0) {
+        <div class="word-section">
+          <h2>Synonyms</h2>
+          <div class="synonyms-list">
+            @for (synonym of wordEntry.synonyms; track synonym) {
+              <a [routerLink]="['/search']" [queryParams]="{ q: synonym }" class="synonym-link">
+                {{ synonym }}
+              </a>
+            }
+          </div>
+        </div>
+      }
     </div>
   }
 </div>

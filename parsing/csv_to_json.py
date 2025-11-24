@@ -1,6 +1,7 @@
 import csv
 import json
 import os
+from synonym_extractor import extract_synonyms
 
 elastic_index = 'dictionary'
 
@@ -26,6 +27,9 @@ with open(input_file, 'r') as csv_file:
 
         if term in curse_words:
             row["tags"].append("curse-word")
+
+        # Extract synonyms from description
+        row["synonyms"] = extract_synonyms(row["description"])
 
         data.append(row)
 
@@ -55,6 +59,10 @@ with open(bulk_output, 'w', encoding='utf-8') as bulk_file:
         # Include tags if present and not empty
         if "tags" in row and row["tags"]:
             document["tags"] = row["tags"]
+
+        # Include synonyms if present and not empty
+        if "synonyms" in row and row["synonyms"]:
+            document["synonyms"] = row["synonyms"]
             
         bulk_file.write(json.dumps(document, ensure_ascii=False))
         bulk_file.write('\n')

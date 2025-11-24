@@ -12,6 +12,7 @@ export interface SearchResult {
     title: string;
     description?: string;
     tags?: string[];
+    synonyms?: string[];
   }>
 }
 
@@ -106,6 +107,28 @@ export class SearchService {
                   query: query,
                   operator: 'and',
                   boost: 5,
+                },
+              },
+            },
+            // Search in synonyms field with lower boost
+            {
+              match: {
+                synonyms: {
+                  query: query,
+                  analyzer: 'term_search_analyzer',
+                  operator: 'and',
+                  fuzziness: 'AUTO',
+                  boost: 0.8,
+                },
+              },
+            },
+            // Exact match on synonyms keyword field
+            {
+              match: {
+                'synonyms.keyword': {
+                  query: query,
+                  operator: 'and',
+                  boost: 3,
                 },
               },
             },
